@@ -73,11 +73,30 @@
         "pageRange": "Omnibus pp. 27–35"
       }
     ],
-    "conceptIds": ["achievement-society", "burnout-society", "vita-contemplativa"],
-    "scholarIds": ["michel-foucault", "hannah-arendt", "walter-benjamin", "friedrich-nietzsche"],
-    "quoteIds": ["q-burnout-1", "q-burnout-2"],
-    "relatedBookIds": ["psychopolitics", "vita-contemplativa", "transparency-society"],
-    "relatedArticleIds": ["art-new-yorker-profile", "art-burnout-review"],
+    "conceptIds": [
+      "achievement-society",
+      "burnout-society",
+      "vita-contemplativa"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "hannah-arendt",
+      "walter-benjamin",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-burnout-1",
+      "q-burnout-2"
+    ],
+    "relatedBookIds": [
+      "psychopolitics",
+      "vita-contemplativa",
+      "transparency-society"
+    ],
+    "relatedArticleIds": [
+      "art-new-yorker-profile",
+      "art-burnout-review"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Müdigkeitsgesellschaft. Berlin: Matthes & Seitz, 2010.",
       "Han, Byung-Chul. The Burnout Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015 (Omnibus pp. 2–39)."
@@ -165,11 +184,28 @@
         "pageRange": "Omnibus pp. 70–72"
       }
     ],
-    "conceptIds": ["transparency-society", "digital-panopticism", "expulsion-of-the-other"],
-    "scholarIds": ["walter-benjamin", "michel-foucault", "martin-heidegger"],
-    "quoteIds": ["q-transparency-1"],
-    "relatedBookIds": ["psychopolitics", "burnout-society", "expulsion-of-the-other"],
-    "relatedArticleIds": ["art-transparency-essay", "art-digital-panopticon"],
+    "conceptIds": [
+      "transparency-society",
+      "digital-panopticism",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "walter-benjamin",
+      "michel-foucault",
+      "martin-heidegger"
+    ],
+    "quoteIds": [
+      "q-transparency-1"
+    ],
+    "relatedBookIds": [
+      "psychopolitics",
+      "burnout-society",
+      "expulsion-of-the-other"
+    ],
+    "relatedArticleIds": [
+      "art-transparency-essay",
+      "art-digital-panopticon"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Transparenzgesellschaft. Berlin: Matthes & Seitz, 2012.",
       "Han, Byung-Chul. The Transparency Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015 (Omnibus pp. 40–75)."
@@ -243,11 +279,25 @@
         "pageRange": "Omnibus pp. 110–113"
       }
     ],
-    "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
-    "scholarIds": ["gwf-hegel", "martin-heidegger", "friedrich-nietzsche"],
-    "quoteIds": ["q-eros-1"],
-    "relatedBookIds": ["expulsion-of-the-other", "disappearance-of-rituals"],
-    "relatedArticleIds": ["art-eros-interview"],
+    "conceptIds": [
+      "agony-of-eros",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "gwf-hegel",
+      "martin-heidegger",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-eros-1"
+    ],
+    "relatedBookIds": [
+      "expulsion-of-the-other",
+      "disappearance-of-rituals"
+    ],
+    "relatedArticleIds": [
+      "art-eros-interview"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Agonie des Eros. Berlin: Matthes & Seitz, 2012.",
       "Han, Byung-Chul. The Agony of Eros. Trans. Erik Butler. Cambridge, MA: MIT Press, 2017 (Omnibus pp. 76–118)."
@@ -364,11 +414,28 @@
         "pageRange": "Omnibus pp. 213–215"
       }
     ],
-    "conceptIds": ["psychopolitics", "digital-panopticism", "achievement-society"],
-    "scholarIds": ["michel-foucault", "friedrich-nietzsche", "gwf-hegel"],
-    "quoteIds": ["q-psychopolitics-1"],
-    "relatedBookIds": ["burnout-society", "transparency-society", "crisis-of-narration"],
-    "relatedArticleIds": ["art-digital-panopticon", "art-new-yorker-profile"],
+    "conceptIds": [
+      "psychopolitics",
+      "digital-panopticism",
+      "achievement-society"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "friedrich-nietzsche",
+      "gwf-hegel"
+    ],
+    "quoteIds": [
+      "q-psychopolitics-1"
+    ],
+    "relatedBookIds": [
+      "burnout-society",
+      "transparency-society",
+      "crisis-of-narration"
+    ],
+    "relatedArticleIds": [
+      "art-digital-panopticon",
+      "art-new-yorker-profile"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Psychopolitik: Neoliberalismus und die neuen Machttechniken. Frankfurt: S. Fischer, 2014.",
       "Han, Byung-Chul. Psychopolitics: Neoliberalism and New Technologies of Power. Trans. Erik Butler. London: Verso, 2017 (Omnibus pp. 167–219)."
@@ -478,11 +545,25 @@
         "pageRange": "Omnibus pp. 475–479"
       }
     ],
-    "conceptIds": ["expulsion-of-the-other", "agony-of-eros", "transparency-society"],
-    "scholarIds": ["martin-heidegger", "walter-benjamin"],
-    "quoteIds": ["q-other-1"],
-    "relatedBookIds": ["agony-of-eros", "disappearance-of-rituals"],
-    "relatedArticleIds": ["art-transparency-essay"],
+    "conceptIds": [
+      "expulsion-of-the-other",
+      "agony-of-eros",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "walter-benjamin"
+    ],
+    "quoteIds": [
+      "q-other-1"
+    ],
+    "relatedBookIds": [
+      "agony-of-eros",
+      "disappearance-of-rituals"
+    ],
+    "relatedArticleIds": [
+      "art-transparency-essay"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Die Austreibung des Anderen. Frankfurt: S. Fischer, 2016.",
       "Han, Byung-Chul. The Expulsion of the Other. Trans. Wieland Hoban. Cambridge: Polity, 2018 (Omnibus pp. 424–480)."
@@ -578,11 +659,26 @@
         "pageRange": "Edition p. 84 ff."
       }
     ],
-    "conceptIds": ["disappearance-of-rituals", "vita-contemplativa", "expulsion-of-the-other"],
-    "scholarIds": ["walter-benjamin", "martin-heidegger", "hannah-arendt"],
-    "quoteIds": ["q-rituals-1"],
-    "relatedBookIds": ["vita-contemplativa", "crisis-of-narration"],
-    "relatedArticleIds": ["art-rituals-review"],
+    "conceptIds": [
+      "disappearance-of-rituals",
+      "vita-contemplativa",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "walter-benjamin",
+      "martin-heidegger",
+      "hannah-arendt"
+    ],
+    "quoteIds": [
+      "q-rituals-1"
+    ],
+    "relatedBookIds": [
+      "vita-contemplativa",
+      "crisis-of-narration"
+    ],
+    "relatedArticleIds": [
+      "art-rituals-review"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Vom Verschwinden der Rituale. Berlin: Ullstein, 2019.",
       "Han, Byung-Chul. The Disappearance of Rituals. Trans. Daniel Steuer. Cambridge: Polity, 2020 (Omnibus pp. 829–883)."
@@ -650,11 +746,26 @@
         "pageRange": "Omnibus pp. 1360–1367"
       }
     ],
-    "conceptIds": ["vita-contemplativa", "burnout-society", "disappearance-of-rituals"],
-    "scholarIds": ["hannah-arendt", "martin-heidegger", "friedrich-nietzsche"],
-    "quoteIds": ["q-vita-1"],
-    "relatedBookIds": ["burnout-society", "disappearance-of-rituals"],
-    "relatedArticleIds": ["art-new-yorker-profile"],
+    "conceptIds": [
+      "vita-contemplativa",
+      "burnout-society",
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "hannah-arendt",
+      "martin-heidegger",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-vita-1"
+    ],
+    "relatedBookIds": [
+      "burnout-society",
+      "disappearance-of-rituals"
+    ],
+    "relatedArticleIds": [
+      "art-new-yorker-profile"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Vita contemplativa oder von der Untätigkeit. Berlin: Ullstein, 2022.",
       "Han, Byung-Chul. Vita Contemplativa: In Praise of Inactivity. Trans. Daniel Steuer. Cambridge: Polity, 2024 (Omnibus pp. 1300–1368)."
@@ -749,14 +860,1162 @@
         "pageRange": "Omnibus pp. 1425–1427"
       }
     ],
-    "conceptIds": ["crisis-of-narration", "disappearance-of-rituals", "transparency-society"],
-    "scholarIds": ["walter-benjamin", "martin-heidegger"],
-    "quoteIds": ["q-narration-1"],
-    "relatedBookIds": ["disappearance-of-rituals", "transparency-society"],
-    "relatedArticleIds": ["art-rituals-review"],
+    "conceptIds": [
+      "crisis-of-narration",
+      "disappearance-of-rituals",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "walter-benjamin",
+      "martin-heidegger"
+    ],
+    "quoteIds": [
+      "q-narration-1"
+    ],
+    "relatedBookIds": [
+      "disappearance-of-rituals",
+      "transparency-society"
+    ],
+    "relatedArticleIds": [
+      "art-rituals-review"
+    ],
     "sourceReferences": [
       "Han, Byung-Chul. Die Krise der Narration. Berlin: Matthes & Seitz, 2023.",
       "Han, Byung-Chul. The Crisis of Narration. Trans. Daniel Steuer. Cambridge: Polity, 2024 (Omnibus pp. 1369–1428)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "in-the-swarm",
+    "title": "In the Swarm",
+    "subtitle": "Digital Prospects",
+    "originalTitle": "Im Schwarm: Ansichten des Digitalen",
+    "originalLanguage": "German",
+    "publicationYear": 2013,
+    "englishPublicationYear": 2017,
+    "publisher": "Matthes & Seitz Berlin / MIT Press (EN)",
+    "translator": "Erik Butler",
+    "category": "Media & Digital Culture",
+    "coverImage": "/book-covers/in-the-swarm.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "A critique of digital communication, outrage swarms, and the erosion of respect, distance, and political representation in the smartphone era.",
+    "centralArgument": "Digital swarms lack the soul, spirit, and stable collective voice of traditional masses; they dissolve public distance into fleeting outrage and turn citizens into isolated, self-exploiting consumers.",
+    "detailedSummary": "Across sixteen brief essays, Han examines how digital media eliminates the pathos of distance required for respect and political deliberation. He contrasts the analog hand with the digital finger, farming with information-hunting, and political representation with the reactive noise of the digital swarm.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "No Respect",
+        "summary": "Contrasts respectful distance (respectare) with the obtrusive, voyeuristic gaze of spectacle (spectare) in digital outrage.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 126–128"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Outrage Society",
+        "summary": "Analyzes digital outrage as a fleeting, unpolitical discharge of affect incapable of forming sustained public discourse.",
+        "status": "verified",
+        "pageRange": "Omnibus p. 129"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "In the Swarm",
+        "summary": "Distinguishes the atomized digital swarm from classical political masses and crowds.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 130–133"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Demediatization",
+        "summary": "Shows how social media bypasses editorial filters and institutional mediation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 134–136"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "From the Hand to the Finger",
+        "summary": "Reflects on Heideggerian handiwork versus the weightless, clicking finger of digital choice.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 142–144"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "From Citizen to Consumer",
+        "summary": "Traces the transformation of political agency into consumerist clicking and liking.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 161–162"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "Psychopolitics",
+        "summary": "Sketches how digital surveillance and big data inaugurate a new psychopolitical regime.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 165–166"
+      }
+    ],
+    "conceptIds": [
+      "digital-panopticism",
+      "psychopolitics",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "hannah-arendt",
+      "michel-foucault",
+      "walter-benjamin"
+    ],
+    "quoteIds": [
+      "q-swarm-1"
+    ],
+    "relatedBookIds": [
+      "transparency-society",
+      "psychopolitics",
+      "infocracy"
+    ],
+    "relatedArticleIds": [
+      "art-digital-panopticon"
+    ],
+    "sourceReferences": [
+      "Han, Byung-Chul. Im Schwarm: Ansichten des Digitalen. Berlin: Matthes & Seitz, 2013.",
+      "Han, Byung-Chul. In the Swarm: Digital Prospects. Trans. Erik Butler. Cambridge, MA: MIT Press, 2017 (Omnibus pp. 119–166)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "saving-beauty",
+    "title": "Saving Beauty",
+    "originalTitle": "Die Errettung des Schönen",
+    "originalLanguage": "German",
+    "publicationYear": 2015,
+    "englishPublicationYear": 2018,
+    "publisher": "S. Fischer Verlag / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Aesthetics & Love",
+    "coverImage": "/book-covers/saving-beauty.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "A philosophical defense of beauty as an encounter with injury, veiling, and negativity against the contemporary cult of the smooth.",
+    "centralArgument": "Today's aesthetics of the smooth—embodied by smartphones, Jeff Koons sculptures, and digital filters—eliminates all negativity and resistance; genuine beauty requires vulnerability, veiling, and lingering.",
+    "detailedSummary": "Across fourteen chapters, Han critiques the reduction of beauty to the pleasant, frictionless \"Like\" of consumer culture. Drawing on Walter Benjamin, Hegel, Heidegger, and Nietzsche, he argues that beauty is inseparable from truth, wound, and distance.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "The Smooth",
+        "summary": "Diagnoses the smooth as the signature of the society of positivity—offering no resistance and inviting only a frictionless Like.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 226–231"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "The Aesthetics of Veiling",
+        "summary": "Engages Walter Benjamin to argue that beauty requires a veil and secrecy rather than pornographic exposure.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 243–246"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "The Aesthetics of Injury",
+        "summary": "Shows how genuine aesthetic experience wounds and disrupts the ego.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 247–250"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Beauty as Truth",
+        "summary": "Recovers the classical link between beauty, truth, and ontological disclosure.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 259–262"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Lingering on Beauty",
+        "summary": "Connects aesthetic contemplation to patience, hesitation, and non-instrumental lingering.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 268–270"
+      }
+    ],
+    "conceptIds": [
+      "transparency-society",
+      "agony-of-eros",
+      "vita-contemplativa"
+    ],
+    "scholarIds": [
+      "walter-benjamin",
+      "gwf-hegel",
+      "martin-heidegger",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-beauty-1"
+    ],
+    "relatedBookIds": [
+      "agony-of-eros",
+      "transparency-society"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Die Errettung des Schönen. Frankfurt: S. Fischer, 2015.",
+      "Han, Byung-Chul. Saving Beauty. Trans. Daniel Steuer. Cambridge: Polity, 2018 (Omnibus pp. 220–277)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "scent-of-time",
+    "title": "The Scent of Time",
+    "subtitle": "A Philosophical Essay on the Art of Lingering",
+    "originalTitle": "Duft der Zeit: Ein philosophischer Essay zur Kunst des Verweilens",
+    "originalLanguage": "German",
+    "publicationYear": 2009,
+    "englishPublicationYear": 2017,
+    "publisher": "transcript Verlag / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Cultural & Phenomenological Studies",
+    "coverImage": "/book-covers/scent-of-time.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "An inquiry into the modern temporal crisis, arguing that atomized time lacks narrative anchor and can only be healed by recovering the contemplative art of lingering.",
+    "centralArgument": "Modernity's temporal crisis is not merely acceleration, but dyschronia—the atomization of time into fleeting instants without narrative cohesion or contemplative duration.",
+    "detailedSummary": "Tracing Western and East Asian conceptions of temporality across twelve chapters, Han contrasts whizzing, scentless hyper-time with the contemplative \"scent\" of lingering time, culminating in a sustained engagement with Heidegger, Arendt, Hegel, and the vita contemplativa.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Non-Time",
+        "summary": "Diagnoses dyschronia and the restless existence of Nietzsche's ultimate man in an age without enduring meaning.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 285–292"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Time without a Scent",
+        "summary": "Explains how atomized time loses narrative duration and historical aroma.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 293–297"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "From the Age of Marching to the Age of Whizzing",
+        "summary": "Traces the shift from linear historical progress to directionless acceleration.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 303–307"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Fragrant Clock: A Short Excursus on Ancient China",
+        "summary": "Examines traditional Chinese incense clocks as symbols of lingering, qualitative duration.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 321–324"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Profound Boredom",
+        "summary": "Explores boredom as a threshold to deeper temporal attentiveness.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 339–343"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "Vita Contemplativa",
+        "summary": "Examines the history of leisure (Musse), Hegel's master-slave dialectic, and Arendt's vita activa.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 344–364"
+      }
+    ],
+    "conceptIds": [
+      "vita-contemplativa",
+      "crisis-of-narration",
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "hannah-arendt",
+      "friedrich-nietzsche",
+      "gwf-hegel"
+    ],
+    "quoteIds": [
+      "q-scent-1"
+    ],
+    "relatedBookIds": [
+      "vita-contemplativa",
+      "burnout-society",
+      "crisis-of-narration"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Duft der Zeit. Bielefeld: transcript Verlag, 2009.",
+      "Han, Byung-Chul. The Scent of Time. Trans. Daniel Steuer. Cambridge: Polity, 2017 (Omnibus pp. 278–365)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "shanzhai",
+    "title": "Shanzhai",
+    "subtitle": "Deconstruction in Chinese",
+    "originalTitle": "Shanzhai: Dekonstruktion auf Chinesisch",
+    "originalLanguage": "German",
+    "publicationYear": 2011,
+    "englishPublicationYear": 2017,
+    "publisher": "Merve Verlag / MIT Press (EN)",
+    "translator": "Philippa Hurd",
+    "category": "Cultural & Phenomenological Studies",
+    "coverImage": "/book-covers/shanzhai.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "A study of Chinese aesthetics, copying, and \"shanzhai\" culture as a fluid, non-essentialist alternative to Western metaphysics of the original.",
+    "centralArgument": "Far from mere piracy, the Chinese practice of copying and transformation (shanzhai) reflects an ontology of continual change and deconstruction that challenges Western fixation on invariant originals.",
+    "detailedSummary": "Examining Chinese calligraphy, seal-stamping, museum replication, and contemporary shanzhai products, Han contrasts Western Platonic essence and copyright with Far Eastern processual transformation.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Quan: Law",
+        "summary": "Contrasts Western essentialist truth with Chinese situational flexibility and Hegel's misreading of Chinese culture.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 372–374"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Zhen Ji: Original",
+        "summary": "Examines how Chinese painting and calligraphy treat the artwork as an evolving, layered archive rather than a static original.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 375–391"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Xian Zhan: Seals of Leisure",
+        "summary": "Explores collector seals as collaborative inscriptions across generations.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 392–406"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Fuzhi: Copy",
+        "summary": "Analyzes replication in Chinese art history and its divergence from Western aura.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 407–412"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Shanzhai: Fake",
+        "summary": "Interprets contemporary shanzhai creativity as playful, adaptive deconstruction.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 413–417"
+      }
+    ],
+    "conceptIds": [
+      "disappearance-of-rituals",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "gwf-hegel",
+      "walter-benjamin",
+      "martin-heidegger"
+    ],
+    "quoteIds": [
+      "q-shanzhai-1"
+    ],
+    "relatedBookIds": [
+      "absence-culture-of-the-far-east",
+      "philosophy-of-zen-buddhism"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Shanzhai: Dekonstruktion auf Chinesisch. Berlin: Merve Verlag, 2011.",
+      "Han, Byung-Chul. Shanzhai: Deconstruction in Chinese. Trans. Philippa Hurd. Cambridge, MA: MIT Press, 2017 (Omnibus pp. 366–423)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "topology-of-violence",
+    "title": "Topology of Violence",
+    "originalTitle": "Topologie der Gewalt",
+    "originalLanguage": "German",
+    "publicationYear": 2011,
+    "englishPublicationYear": 2018,
+    "publisher": "Matthes & Seitz Berlin / MIT Press (EN)",
+    "translator": "Amanda DeMarco",
+    "category": "Social & Political Philosophy",
+    "coverImage": "/book-covers/topology-of-violence.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "Traces how violence has migrated from visible, external sovereign force into invisible, systemic, and autoaggressive neuronal forms.",
+    "centralArgument": "Violence has not disappeared in modernity; it has shifted from visible negativity to invisible, capillary, and positive forms—culminating in the self-directed violence of the achievement-subject.",
+    "detailedSummary": "Divided into Macro-physics and Micro-physics of Violence, Han surveys archaic sacrifice, sovereign power, Benjamin's divine violence, Foucault's micro-physics, and the modern violence of positivity and transparency.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Introduction",
+        "summary": "Argues that violence is protean, shifting from the visible and frontal to the invisible, psychological, and neuronal.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 486–487"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "I. The Macro-physics of Violence",
+        "summary": "Analyzes archaic, sovereign, and political forms of external violence through Freud, Benjamin, and Schmitt.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 488–529"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "II. The Micro-physics of Violence",
+        "summary": "Examines systemic, positive, transparent, and rhizomatic violence in late-modern achievement society.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 530–562"
+      }
+    ],
+    "conceptIds": [
+      "burnout-society",
+      "achievement-society",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "walter-benjamin",
+      "friedrich-nietzsche",
+      "hannah-arendt"
+    ],
+    "quoteIds": [
+      "q-violence-1"
+    ],
+    "relatedBookIds": [
+      "burnout-society",
+      "what-is-power",
+      "psychopolitics"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Topologie der Gewalt. Berlin: Matthes & Seitz, 2011.",
+      "Han, Byung-Chul. Topology of Violence. Trans. Amanda DeMarco. Cambridge, MA: MIT Press, 2018 (Omnibus pp. 481–562)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "what-is-power",
+    "title": "What Is Power?",
+    "originalTitle": "Was ist Macht?",
+    "originalLanguage": "German",
+    "publicationYear": 2005,
+    "englishPublicationYear": 2019,
+    "publisher": "Philipp Reclam jun. / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Social & Political Philosophy",
+    "coverImage": "/book-covers/what-is-power.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "A systematic philosophical anatomy of power, arguing that true power operates not merely through coercion but through spatial continuation of the self into the Other.",
+    "centralArgument": "Power is not reducible to brute force or prohibition; highest power operates quietly by shaping the horizon of meaning so that the Other willingly aligns with it.",
+    "detailedSummary": "Across five rigorous chapters—Logic, Semantics, Metaphysics, Politics, and Ethics of Power—Han engages Hegel, Nietzsche, Foucault, Luhmann, and Arendt to construct a unified theory of power.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "The Logic of Power",
+        "summary": "Critiques purely causal models of power and examines how power structures freedom and consent.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 569–582"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "The Semantics of Power",
+        "summary": "Analyzes power as a symbolic medium of communication and meaning-making.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 583–597"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "The Metaphysics of Power",
+        "summary": "Engages Nietzsche and Heidegger on will to power, Being, and spatiality.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 598–611"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "The Politics of Power",
+        "summary": "Compares Arendt's communicative power with Foucault's biopolitical power.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 612–626"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Ethics of Power",
+        "summary": "Explores hospitality, friendliness, and ethical limits to domination.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 627–647"
+      }
+    ],
+    "conceptIds": [
+      "psychopolitics",
+      "achievement-society"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "hannah-arendt",
+      "friedrich-nietzsche",
+      "gwf-hegel",
+      "martin-heidegger"
+    ],
+    "quoteIds": [
+      "q-power-1"
+    ],
+    "relatedBookIds": [
+      "psychopolitics",
+      "topology-of-violence"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Was ist Macht? Stuttgart: Reclam, 2005.",
+      "Han, Byung-Chul. What Is Power? Trans. Daniel Steuer. Cambridge: Polity, 2019 (Omnibus pp. 563–648)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "good-entertainment",
+    "title": "Good Entertainment",
+    "subtitle": "A Deconstruction of the Western Passion Narrative",
+    "originalTitle": "Gute Unterhaltung: Eine Dekonstruktion der abendländischen Passionsgeschichte",
+    "originalLanguage": "German",
+    "publicationYear": 2016,
+    "englishPublicationYear": 2019,
+    "publisher": "Matthes & Seitz Berlin / MIT Press (EN)",
+    "translator": "Adrian Nathan West",
+    "category": "Aesthetics & Love",
+    "coverImage": "/book-covers/good-entertainment.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "A philosophical genealogy of entertainment, challenging the Western opposition between serious suffering/truth and playful amusement.",
+    "centralArgument": "Western metaphysics has historically subordinated play and entertainment to the solemnity of suffering and labor; yet genuine serenity and playfulness carry deep philosophical dignity.",
+    "detailedSummary": "Tracing entertainment from Christian Passion narratives and Kantian moral rigor to Kafka's Hunger Artist, Daoism, and Zen satori, Han deconstructs the divide between high seriousness and good entertainment.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Sweet Cross",
+        "summary": "Examines how Western theology tied truth and depth to suffering and the Cross.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 659–666"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Butterfly Dreams",
+        "summary": "Contrasts Western seriousness with Zhuangzi's playful transformation and lightness.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 667–671"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Satori",
+        "summary": "Explores Zen awakening as a sudden, playful release from heavy conceptual labor.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 676–680"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Being as Passion",
+        "summary": "Engages Heidegger and Western ontology on suffering, mood, and seriousness.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 691–698"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "A Metatheory of Entertainment",
+        "summary": "Synthesizes a philosophical defense of play, serenity, and non-instrumental delight.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 706–708"
+      }
+    ],
+    "conceptIds": [
+      "vita-contemplativa",
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "friedrich-nietzsche",
+      "gwf-hegel"
+    ],
+    "quoteIds": [
+      "q-entertainment-1"
+    ],
+    "relatedBookIds": [
+      "vita-contemplativa",
+      "philosophy-of-zen-buddhism"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Gute Unterhaltung. Berlin: Matthes & Seitz, 2016.",
+      "Han, Byung-Chul. Good Entertainment. Trans. Adrian Nathan West. Cambridge, MA: MIT Press, 2019 (Omnibus pp. 649–716)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "capitalism-and-the-death-drive",
+    "title": "Capitalism and the Death Drive",
+    "originalTitle": "Kapitalismus und Todestrieb",
+    "originalLanguage": "German",
+    "publicationYear": 2019,
+    "englishPublicationYear": 2021,
+    "publisher": "Matthes & Seitz Berlin / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Political Economy & Technology",
+    "coverImage": "/book-covers/capitalism-and-the-death-drive.svg",
+    "featured": false,
+    "recentlyAdded": true,
+    "shortDescription": "Essays and interviews arguing that late-modern capitalism is propelled by a destructive death drive that turns growth into ecological and psychic annihilation.",
+    "centralArgument": "Capitalism's compulsive accumulation and hyper-production are manifestations of Freud's death drive—a destructive rage that reduces life to survival and threatens both psyche and planet.",
+    "detailedSummary": "Collecting essays on revolution, total exploitation, dataism, refugees, and pandemic-era survival society, Han links neoliberal self-exploitation to ecological collapse and the erosion of Eros.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Capitalism and the Death Drive",
+        "summary": "Applies Walter Benjamin and Freud to argue that capitalism experiences its own annihilation as aestheticized growth.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 726–735"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Why Revolution Is Impossible Today",
+        "summary": "Explains why atomized achievement-subjects turn anger inward into depression rather than collective revolt.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 736–740"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Inside the Digital Panopticon",
+        "summary": "Revisits digital surveillance as voluntary, data-driven self-exposure.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 746–750"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Dataism and Nihilism",
+        "summary": "Critiques algorithmic dataism as a nihilistic evacuation of meaning.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 756–757"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The End of Liberalism",
+        "summary": "Examines the crisis of liberal democracy under biopolitical and digital pressures.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 794–797"
+      }
+    ],
+    "conceptIds": [
+      "burnout-society",
+      "digital-panopticism",
+      "psychopolitics"
+    ],
+    "scholarIds": [
+      "walter-benjamin",
+      "hannah-arendt",
+      "martin-heidegger",
+      "michel-foucault"
+    ],
+    "quoteIds": [
+      "q-death-drive-1"
+    ],
+    "relatedBookIds": [
+      "psychopolitics",
+      "burnout-society",
+      "palliative-society"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Kapitalismus und Todestrieb. Berlin: Matthes & Seitz, 2019.",
+      "Han, Byung-Chul. Capitalism and the Death Drive. Trans. Daniel Steuer. Cambridge: Polity, 2021 (Omnibus pp. 717–828)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "palliative-society",
+    "title": "The Palliative Society",
+    "subtitle": "Pain Today",
+    "originalTitle": "Palliativgesellschaft: Schmerz heute",
+    "originalLanguage": "German",
+    "publicationYear": 2020,
+    "englishPublicationYear": 2021,
+    "publisher": "Matthes & Seitz Berlin / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Social & Political Philosophy",
+    "coverImage": "/book-covers/palliative-society.svg",
+    "featured": false,
+    "recentlyAdded": true,
+    "shortDescription": "A diagnosis of contemporary \"algophobia\"—our generalized fear of pain—and how the compulsion for permanent happiness anesthetizes political and existential life.",
+    "centralArgument": "Modernity's universal fear of pain (algophobia) produces a palliative society of permanent anaesthesia, reducing human existence to bare survival and eliminating the transformative negativity of suffering.",
+    "detailedSummary": "Drawing on Ernst Jünger, Nietzsche, Hegel, Heidegger, and Benjamin, Han argues that a society incapable of enduring pain loses its capacity for truth, love, and political transformation.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Algophobia",
+        "summary": "Introduces the generalized fear of pain as a cipher for contemporary society's flight into anaesthesia.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 889–892"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "The Compulsion of Happiness",
+        "summary": "Critiques positive psychology and neoliberal happiness imperatives as instruments of pacification.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 893–897"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Survival",
+        "summary": "Examines how pandemic-era biopolitics elevated bare biological survival above the good life.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 898–900"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "The Dialectic of Pain",
+        "summary": "Draws on Hegel to show how pain and negativity are essential to consciousness and change.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 913–915"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Last Man",
+        "summary": "Connects palliative anaesthesia to Nietzsche's prophecy of the comfort-seeking Last Man.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 925–928"
+      }
+    ],
+    "conceptIds": [
+      "burnout-society",
+      "agony-of-eros",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "friedrich-nietzsche",
+      "gwf-hegel",
+      "martin-heidegger",
+      "walter-benjamin",
+      "michel-foucault"
+    ],
+    "quoteIds": [
+      "q-palliative-1"
+    ],
+    "relatedBookIds": [
+      "burnout-society",
+      "capitalism-and-the-death-drive"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Palliativgesellschaft: Schmerz heute. Berlin: Matthes & Seitz, 2020.",
+      "Han, Byung-Chul. The Palliative Society: Pain Today. Trans. Daniel Steuer. Cambridge: Polity, 2021 (Omnibus pp. 884–931)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "hyperculture",
+    "title": "Hyperculture",
+    "subtitle": "Culture and Globalization",
+    "originalTitle": "Hyperkulturalität: Kultur und Globalisierung",
+    "originalLanguage": "German",
+    "publicationYear": 2005,
+    "englishPublicationYear": 2022,
+    "publisher": "Merve Verlag / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Cultural & Phenomenological Studies",
+    "coverImage": "/book-covers/hyperculture.svg",
+    "featured": false,
+    "recentlyAdded": true,
+    "shortDescription": "An early philosophical exploration of globalized culture as a hypertextual, non-hierarchical network of juxtaposition rather than rooted authenticity.",
+    "centralArgument": "Globalization dissolves bounded, territorial cultures into a \"hyperculture\" of juxtapositions and windows—offering a liberating \"culture of friendliness\" beyond essentialist identity.",
+    "detailedSummary": "Across twenty essays engaging Hegel, Nietzsche, Heidegger, and Benjamin, Han contrasts nostalgic notions of culture as rooted home with hypercultural identity, fusion, and hospitality.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Tourist in a Hawaiian Shirt",
+        "summary": "Introduces the figure of the global tourist to ask whether culture is ending or opening into a new hypercultural space.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 942–943"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Hypertext and Hyperculture",
+        "summary": "Compares globalized cultural forms to non-linear hypertext links.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 948–950"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "The De-Auratization of Culture",
+        "summary": "Draws on Benjamin to show how cultural artifacts lose territorial aura in global circulation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 970–972"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Culture of Friendliness",
+        "summary": "Sketches an ethics of open, non-possessive cultural hospitality.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 997–1000"
+      }
+    ],
+    "conceptIds": [
+      "expulsion-of-the-other",
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "walter-benjamin",
+      "friedrich-nietzsche",
+      "gwf-hegel"
+    ],
+    "quoteIds": [
+      "q-hyperculture-1"
+    ],
+    "relatedBookIds": [
+      "shanzhai",
+      "absence-culture-of-the-far-east"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Hyperkulturalität: Kultur und Globalisierung. Berlin: Merve Verlag, 2005.",
+      "Han, Byung-Chul. Hyperculture: Culture and Globalization. Trans. Daniel Steuer. Cambridge: Polity, 2022 (Omnibus pp. 932–1011)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "infocracy",
+    "title": "Infocracy",
+    "subtitle": "Digitalization and the Crisis of Democracy",
+    "originalTitle": "Infokratie: Digitalisierung und die Krise der Demokratie",
+    "originalLanguage": "German",
+    "publicationYear": 2021,
+    "englishPublicationYear": 2022,
+    "publisher": "Matthes & Seitz Berlin / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Political Economy & Technology",
+    "coverImage": "/book-covers/infocracy.svg",
+    "featured": false,
+    "recentlyAdded": true,
+    "shortDescription": "Examines how algorithmic information regimes, micro-targeting, and infodemics undermine Habermasian communicative rationality and democratic truth.",
+    "centralArgument": "In an information regime, power belongs not to disciplinary institutions but to those who control algorithmic data flows—replacing public deliberation with tribal echo chambers and a crisis of truth.",
+    "detailedSummary": "Across five incisive chapters, Han analyzes the transition from Foucault's disciplinary regime to the information regime, the collapse of communicative action, and the rise of post-factual digital tribalism.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "The Information Regime",
+        "summary": "Defines the information regime as domination through data, algorithms, and predictive behavioral control.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1019–1025"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Infocracy",
+        "summary": "Shows how social media platforms and bots distort democratic opinion formation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1026–1033"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "The End of Communicative Action",
+        "summary": "Critiques Habermas's ideal speech situation in light of algorithmic polarization.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1034–1039"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Digital Rationality",
+        "summary": "Distinguishes algorithmic calculation from discursive political reason.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1040–1046"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Crisis of Truth",
+        "summary": "Analyzes post-truth politics and the nihilistic erosion of shared factual reality.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1047–1057"
+      }
+    ],
+    "conceptIds": [
+      "digital-panopticism",
+      "psychopolitics",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "hannah-arendt",
+      "walter-benjamin",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-infocracy-1"
+    ],
+    "relatedBookIds": [
+      "psychopolitics",
+      "in-the-swarm",
+      "transparency-society"
+    ],
+    "relatedArticleIds": [
+      "art-digital-panopticon"
+    ],
+    "sourceReferences": [
+      "Han, Byung-Chul. Infokratie: Digitalisierung und die Krise der Demokratie. Berlin: Matthes & Seitz, 2021.",
+      "Han, Byung-Chul. Infocracy: Digitalization and the Crisis of Democracy. Trans. Daniel Steuer. Cambridge: Polity, 2022 (Omnibus pp. 1012–1058)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "non-things",
+    "title": "Non-Things",
+    "subtitle": "Upheaval in the Lifeworld",
+    "originalTitle": "Undinge: Umbrüche der Lebenswelt",
+    "originalLanguage": "German",
+    "publicationYear": 2021,
+    "englishPublicationYear": 2022,
+    "publisher": "Ullstein Verlag / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Media & Digital Culture",
+    "coverImage": "/book-covers/non-things.svg",
+    "featured": false,
+    "recentlyAdded": true,
+    "shortDescription": "A phenomenology of how intangible information and digital \"non-things\" are displacing tangible things, memory, and bodily stillness.",
+    "centralArgument": "The terrestrial order of durable things—which Hannah Arendt saw as stabilizing human life—is being displaced by weightless digital non-things (information), eroding dwelling, memory, and tactile presence.",
+    "detailedSummary": "Drawing on Arendt, Heidegger, Walter Benjamin, and Vilém Flusser, Han examines smartphones, selfies, artificial intelligence, things close to the heart, and stillness, closing with a poignant meditation on the jukebox.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "From Things to Non-things",
+        "summary": "Contrasts Arendt's stabilizing \"things of the world\" with Flusser's intangible digital non-things.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1068–1075"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "From Possessing to Experiencing",
+        "summary": "Analyzes the shift from durable ownership to fleeting experiential consumption.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1076–1079"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Smartphone",
+        "summary": "Examines the smartphone as an addictive digital subjugation device that eliminates quiet solitude.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1080–1086"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Selfies",
+        "summary": "Reads the selfie as a symptom of narcissistic emptiness rather than self-love.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1087–1091"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Artificial Intelligence",
+        "summary": "Contrasts algorithmic AI calculation with embodied, affective human thought.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1092–1097"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "Views of Things",
+        "summary": "Explores the magic, villainy, and poetic presence of physical objects in art and Heidegger's phenomenology.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1098–1124"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "Stillness",
+        "summary": "Calls for silence and attentive lingering amid digital noise.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1125–1130"
+      },
+      {
+        "chapterNumber": 8,
+        "title": "Excursus on the Jukebox",
+        "summary": "Reflects on analog memory and Peter Handke's meditation on the jukebox.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1131–1138"
+      }
+    ],
+    "conceptIds": [
+      "vita-contemplativa",
+      "crisis-of-narration",
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "hannah-arendt",
+      "martin-heidegger",
+      "walter-benjamin",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-nonthings-1"
+    ],
+    "relatedBookIds": [
+      "vita-contemplativa",
+      "crisis-of-narration",
+      "disappearance-of-rituals"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Undinge: Umbrüche der Lebenswelt. Berlin: Ullstein, 2021.",
+      "Han, Byung-Chul. Non-Things: Upheaval in the Lifeworld. Trans. Daniel Steuer. Cambridge: Polity, 2022 (Omnibus pp. 1059–1139)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "philosophy-of-zen-buddhism",
+    "title": "The Philosophy of Zen Buddhism",
+    "originalTitle": "Philosophie des Zen-Buddhismus",
+    "originalLanguage": "German",
+    "publicationYear": 2002,
+    "englishPublicationYear": 2022,
+    "publisher": "Philipp Reclam jun. / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Cultural & Phenomenological Studies",
+    "coverImage": "/book-covers/philosophy-of-zen-buddhism.svg",
+    "featured": false,
+    "recentlyAdded": false,
+    "shortDescription": "A comparative philosophical study confronting Western metaphysics (Plato, Hegel, Nietzsche, Heidegger) with Zen Buddhism's insights into emptiness, non-self, and dwelling nowhere.",
+    "centralArgument": "Zen Buddhism dissolves substance, ego-centeredness, and teleological striving into emptiness (sunyata) and radical friendliness toward the world's ephemeral phenomena.",
+    "detailedSummary": "Interweaving haikus with comparative philosophy, Han explores six dimensions of Zen thought—A Religion without God, Emptiness, No One, Dwelling Nowhere, Death, and Friendliness—illuminating the philosophical roots of his later critiques of ego-driven modernity.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "A Religion without God",
+        "summary": "Contrasts Zen immanence with Western onto-theology.",
+        "status": "verified",
+        "pageRange": "Edition p. 1 ff."
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Emptiness",
+        "summary": "Examines sunyata not as nihilistic nothingness, but as open, non-possessive fullness.",
+        "status": "verified",
+        "pageRange": "Edition p. 25 ff."
+      },
+      {
+        "chapterNumber": 3,
+        "title": "No One",
+        "summary": "Deconstructs the sovereign ego in dialogue with Western subjectivity.",
+        "status": "verified",
+        "pageRange": "Edition p. 42 ff."
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Dwelling Nowhere",
+        "summary": "Explores non-attachment and fluid presence in space and time.",
+        "status": "verified",
+        "pageRange": "Edition p. 58 ff."
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Death",
+        "summary": "Compares Zen acceptance of impermanence with Heideggerian being-toward-death.",
+        "status": "verified",
+        "pageRange": "Edition p. 69 ff."
+      },
+      {
+        "chapterNumber": 6,
+        "title": "Friendliness",
+        "summary": "Concludes with an ethics of quiet friendliness and non-violent attentiveness.",
+        "status": "verified",
+        "pageRange": "Edition p. 83 ff."
+      }
+    ],
+    "conceptIds": [
+      "vita-contemplativa",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "gwf-hegel",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-zen-1"
+    ],
+    "relatedBookIds": [
+      "absence-culture-of-the-far-east",
+      "vita-contemplativa"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Philosophie des Zen-Buddhismus. Ditzingen: Reclam, 2002.",
+      "Han, Byung-Chul. The Philosophy of Zen Buddhism. Trans. Daniel Steuer. Cambridge: Polity, 2022 (Omnibus pp. 1140–1217)."
+    ],
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "absence-culture-of-the-far-east",
+    "title": "Absence",
+    "subtitle": "On the Culture and Philosophy of the Far East",
+    "originalTitle": "Abwesen: Zur Kultur und Philosophie des fernen Ostens",
+    "originalLanguage": "German",
+    "publicationYear": 2007,
+    "englishPublicationYear": 2023,
+    "publisher": "Merve Verlag / Polity Press (EN)",
+    "translator": "Daniel Steuer",
+    "category": "Cultural & Phenomenological Studies",
+    "coverImage": "/book-covers/absence-culture-of-the-far-east.svg",
+    "featured": false,
+    "recentlyAdded": true,
+    "shortDescription": "A philosophical contrast between Western metaphysics of essence and presence and Far Eastern aesthetics of absence, shadow, emptiness, and friendliness.",
+    "centralArgument": "Where Western philosophy seeks permanent presence, substance, and full illumination, Far Eastern thought values absence, shadow, and non-insistent \"happening\" beyond active and passive.",
+    "detailedSummary": "Examining Chinese and Japanese painting, gardens, architecture, and rituals of bowing, Han traces an aesthetics of \"absencing\" that anticipates his later critiques of Western hyper-transparency and activism.",
+    "chapters": [
+      {
+        "chapterNumber": 1,
+        "title": "Light and Shadow – The Aesthetics of Absencing",
+        "summary": "Contrasts Western full illumination with Far Eastern appreciation of shadow and withdrawal.",
+        "status": "verified",
+        "pageRange": "Edition p. 32 ff."
+      },
+      {
+        "chapterNumber": 2,
+        "title": "Knowledge and Daftness – On the Way to Paradise",
+        "summary": "Explores Daoist unlearning and non-calculative wisdom.",
+        "status": "verified",
+        "pageRange": "Edition p. 45 ff."
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Land and Sea – Strategies of Thinking",
+        "summary": "Compares Western territorial ontology with fluid Far Eastern strategies of thought.",
+        "status": "verified",
+        "pageRange": "Edition p. 56 ff."
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Doing and Happening – Beyond Active and Passive",
+        "summary": "Anticipates Vita Contemplativa by examining wu-wei beyond the active/passive binary.",
+        "status": "verified",
+        "pageRange": "Edition p. 74 ff."
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Greeting and Bowing – Friendliness",
+        "summary": "Reads the ritual bow as an empty, hospitable gesture free of ego-assertion.",
+        "status": "verified",
+        "pageRange": "Edition p. 90 ff."
+      }
+    ],
+    "conceptIds": [
+      "vita-contemplativa",
+      "disappearance-of-rituals",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "walter-benjamin",
+      "gwf-hegel",
+      "friedrich-nietzsche"
+    ],
+    "quoteIds": [
+      "q-absence-1"
+    ],
+    "relatedBookIds": [
+      "philosophy-of-zen-buddhism",
+      "shanzhai",
+      "vita-contemplativa"
+    ],
+    "relatedArticleIds": [],
+    "sourceReferences": [
+      "Han, Byung-Chul. Abwesen: Zur Kultur und Philosophie des fernen Ostens. Berlin: Merve Verlag, 2007.",
+      "Han, Byung-Chul. Absence: On the Culture and Philosophy of the Far East. Trans. Daniel Steuer. Cambridge: Polity, 2023 (Omnibus pp. 1218–1299)."
     ],
     "verificationStatus": "verified"
   }

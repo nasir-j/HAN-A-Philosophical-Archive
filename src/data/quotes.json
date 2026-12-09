@@ -3,8 +3,13 @@
     "id": "q-burnout-1",
     "text": "Twenty-first-century society is no longer a disciplinary society, but rather an achievement society [Leistungsgesellschaft]. Also, its inhabitants are no longer 'obedience-subjects' but 'achievement-subjects.' They are entrepreneurs of themselves.",
     "bookId": "burnout-society",
-    "conceptIds": ["achievement-society", "burnout-society"],
-    "scholarIds": ["michel-foucault"],
+    "conceptIds": [
+      "achievement-society",
+      "burnout-society"
+    ],
+    "scholarIds": [
+      "michel-foucault"
+    ],
     "pageReference": "Omnibus p. 11 (Beyond Disciplinary Society)",
     "editionNote": "Verbatim quotation from Stanford University Press English edition (trans. Erik Butler, 2015).",
     "epistemicLayer": "direct-quotation",
@@ -14,7 +19,10 @@
     "id": "q-burnout-2",
     "text": "Neurological illnesses such as depression, attention deficit hyperactivity disorder (ADHD), borderline personality disorder (BPD), and burnout syndrome mark the landscape of pathology at the beginning of the twenty-first century. They are not infections, but infarctions; they do not follow from the negativity of what is immunologically foreign, but from an excess of positivity.",
     "bookId": "burnout-society",
-    "conceptIds": ["burnout-society", "vita-contemplativa"],
+    "conceptIds": [
+      "burnout-society",
+      "vita-contemplativa"
+    ],
     "scholarIds": [],
     "pageReference": "Omnibus p. 7 (Neuronal Power)",
     "editionNote": "Verbatim quotation from Stanford University Press English edition (trans. Erik Butler, 2015).",
@@ -25,7 +33,10 @@
     "id": "q-transparency-1",
     "text": "Wherever information is very easy to obtain, as is the case today, the social system switches from trust to control. The society of transparency is not a society of trust, but a society of control.",
     "bookId": "transparency-society",
-    "conceptIds": ["transparency-society", "digital-panopticism"],
+    "conceptIds": [
+      "transparency-society",
+      "digital-panopticism"
+    ],
     "scholarIds": [],
     "pageReference": "Omnibus p. 44 (Preface)",
     "editionNote": "Verbatim quotation from Stanford University Press English edition (trans. Erik Butler, 2015).",
@@ -36,8 +47,14 @@
     "id": "q-psychopolitics-1",
     "text": "We are living in a particular phase of history: freedom itself is bringing forth compulsion and constraint.",
     "bookId": "psychopolitics",
-    "conceptIds": ["psychopolitics", "digital-panopticism", "achievement-society"],
-    "scholarIds": ["michel-foucault"],
+    "conceptIds": [
+      "psychopolitics",
+      "digital-panopticism",
+      "achievement-society"
+    ],
+    "scholarIds": [
+      "michel-foucault"
+    ],
     "pageReference": "Omnibus p. 174 (The Crisis of Freedom)",
     "editionNote": "Verbatim quotation from Verso Books English edition (trans. Erik Butler, 2017).",
     "epistemicLayer": "direct-quotation",
@@ -47,8 +64,13 @@
     "id": "q-eros-1",
     "text": "In truth, love refuses to accept all such norms of the contemporary world — the world of globalized capitalism — because it is not a simple pact of pleasant coexistence between two individuals; rather it is the radical experience, perhaps to the outermost point, of the existence of the Other.",
     "bookId": "agony-of-eros",
-    "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
-    "scholarIds": ["gwf-hegel"],
+    "conceptIds": [
+      "agony-of-eros",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "gwf-hegel"
+    ],
     "pageReference": "Omnibus p. 81 (Foreword: The Reinvention of Love)",
     "editionNote": "Verbatim quotation from MIT Press English edition (trans. Erik Butler, 2017).",
     "epistemicLayer": "direct-quotation",
@@ -58,8 +80,12 @@
     "id": "q-other-1",
     "text": "The negativity of the Other now gives way to the positivity of the Same. The proliferation of the Same constitutes the pathological changes that afflict the social body. It is made sick not by denial and prohibition, but by over-communication and over-consumption; not by suppression and negation, but by permissiveness and affirmation.",
     "bookId": "expulsion-of-the-other",
-    "conceptIds": ["expulsion-of-the-other"],
-    "scholarIds": ["martin-heidegger"],
+    "conceptIds": [
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "martin-heidegger"
+    ],
     "pageReference": "Omnibus p. 429 (The Terror of the Same)",
     "editionNote": "Verbatim quotation from Polity Press English edition (trans. Wieland Hoban, 2018).",
     "epistemicLayer": "direct-quotation",
@@ -69,8 +95,12 @@
     "id": "q-rituals-1",
     "text": "Rituals are symbolic acts. They represent, and pass on, the values and orders on which a community is based. They bring forth a community without communication; today, however, communication without community prevails.",
     "bookId": "disappearance-of-rituals",
-    "conceptIds": ["disappearance-of-rituals"],
-    "scholarIds": ["walter-benjamin"],
+    "conceptIds": [
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "walter-benjamin"
+    ],
     "pageReference": "Omnibus p. 833 (The Compulsion of Production)",
     "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2020).",
     "epistemicLayer": "direct-quotation",
@@ -80,8 +110,13 @@
     "id": "q-vita-1",
     "text": "We are losing a sense for the kind of inactivity that is not an incapability, not a refusal, not just the absence of activity but a capacity in itself. Inactivity has a logic of its own, its own language, temporality, architecture, magnificence – even its own magic.",
     "bookId": "vita-contemplativa",
-    "conceptIds": ["vita-contemplativa"],
-    "scholarIds": ["hannah-arendt", "martin-heidegger"],
+    "conceptIds": [
+      "vita-contemplativa"
+    ],
+    "scholarIds": [
+      "hannah-arendt",
+      "martin-heidegger"
+    ],
     "pageReference": "Omnibus p. 1306 (Views of Inactivity)",
     "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2024).",
     "epistemicLayer": "direct-quotation",
@@ -91,11 +126,240 @@
     "id": "q-narration-1",
     "text": "The newspaper reader's attention extends only to what is near. It shrinks to mere curiosity. The modern newspaper reader jumps from one news item to the next, instead of letting her gaze drift into the distance and linger. The modern reader has lost the long, slow, lingering gaze.",
     "bookId": "crisis-of-narration",
-    "conceptIds": ["crisis-of-narration"],
-    "scholarIds": ["walter-benjamin"],
+    "conceptIds": [
+      "crisis-of-narration"
+    ],
+    "scholarIds": [
+      "walter-benjamin"
+    ],
     "pageReference": "Omnibus p. 1380 (From Narration to Information)",
     "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2024).",
     "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-swarm-1",
+    "text": "Respect presupposes a distanced look—the pathos of distance. Today, it is yielding to the obtrusive staring of spectacle.",
+    "bookId": "in-the-swarm",
+    "conceptIds": [
+      "digital-panopticism",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "friedrich-nietzsche"
+    ],
+    "pageReference": "Omnibus p. 126 (No Respect)",
+    "editionNote": "Verbatim quotation from MIT Press English edition (trans. Erik Butler, 2017).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-beauty-1",
+    "text": "The smooth is the signature of the present time. It connects the sculptures of Jeff Koons, iPhones and Brazilian waxing. Beyond its aesthetic effect, it reflects a general social imperative. It embodies today's society of positivity.",
+    "bookId": "saving-beauty",
+    "conceptIds": [
+      "transparency-society",
+      "agony-of-eros"
+    ],
+    "scholarIds": [],
+    "pageReference": "Omnibus p. 226 (The Smooth)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2018).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-scent-1",
+    "text": "Nietzsche's 'ultimate man' is remarkably relevant to our present times. 'Health', which is nowadays considered an absolute value – almost a religion – was already 'respect[ed]' by the ultimate man.",
+    "bookId": "scent-of-time",
+    "conceptIds": [
+      "vita-contemplativa",
+      "crisis-of-narration"
+    ],
+    "scholarIds": [
+      "friedrich-nietzsche"
+    ],
+    "pageReference": "Omnibus p. 285 (Non-Time)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2017).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-shanzhai-1",
+    "text": "In Chinese painting and calligraphy, the original is not a static, closed essence; rather, the artwork lives through ongoing copying, commentary, and transformation.",
+    "bookId": "shanzhai",
+    "conceptIds": [
+      "disappearance-of-rituals"
+    ],
+    "scholarIds": [
+      "gwf-hegel",
+      "walter-benjamin"
+    ],
+    "pageReference": "Omnibus pp. 375–391 (Zhen Ji: Original)",
+    "editionNote": "Concise summary of Han's argument in Zhen Ji: Original (MIT Press, 2017).",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-violence-1",
+    "text": "There are things that don't disappear. Violence is one of them. Today it is shifting from the visible to the invisible, from the frontal to the viral, from brute force to mediated force, from the physical to the psychological, from the negative to the positive.",
+    "bookId": "topology-of-violence",
+    "conceptIds": [
+      "burnout-society",
+      "achievement-society"
+    ],
+    "scholarIds": [
+      "michel-foucault"
+    ],
+    "pageReference": "Omnibus p. 486 (Introduction)",
+    "editionNote": "Verbatim quotation from MIT Press English edition (trans. Amanda DeMarco, 2018).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-power-1",
+    "text": "Power is usually defined as a causal relation: the power of the ego is the cause which effects a particular behaviour in an alter against the latter's will.",
+    "bookId": "what-is-power",
+    "conceptIds": [
+      "psychopolitics"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "hannah-arendt"
+    ],
+    "pageReference": "Omnibus p. 569 (The Logic of Power)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2019).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-entertainment-1",
+    "text": "Western philosophy has long treated suffering and seriousness as the sole pathway to truth, overlooking the serene, non-instrumental wisdom of play and good entertainment.",
+    "bookId": "good-entertainment",
+    "conceptIds": [
+      "vita-contemplativa"
+    ],
+    "scholarIds": [
+      "martin-heidegger"
+    ],
+    "pageReference": "Omnibus pp. 659–708",
+    "editionNote": "Summary of Han's central thesis in Good Entertainment (MIT Press, 2019).",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-death-drive-1",
+    "text": "What Benjamin said of fascism is today true of capitalism: self-alienation may have reached a point 'where it can experience its own annihilation as a supreme aesthetic pleasure'.",
+    "bookId": "capitalism-and-the-death-drive",
+    "conceptIds": [
+      "burnout-society",
+      "psychopolitics"
+    ],
+    "scholarIds": [
+      "walter-benjamin"
+    ],
+    "pageReference": "Omnibus p. 726 (Capitalism and the Death Drive)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2021).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-palliative-1",
+    "text": "Today, a universal algophobia rules: a generalized fear of pain. The ability to tolerate pain is rapidly diminishing. The consequence of this algophobia is a permanent anaesthesia.",
+    "bookId": "palliative-society",
+    "conceptIds": [
+      "burnout-society",
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "friedrich-nietzsche"
+    ],
+    "pageReference": "Omnibus p. 889 (Algophobia)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2021).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-hyperculture-1",
+    "text": "After the end of culture, should the new human being simply be called 'tourist'? Or are we at long last living in a culture that affords us the freedom to spread into the wide open world?",
+    "bookId": "hyperculture",
+    "conceptIds": [
+      "expulsion-of-the-other"
+    ],
+    "scholarIds": [
+      "walter-benjamin",
+      "martin-heidegger"
+    ],
+    "pageReference": "Omnibus p. 942 (Tourist in a Hawaiian Shirt)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2022).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-infocracy-1",
+    "text": "With the term 'information regime' I refer to a form of domination in which information and its processing by algorithms and artificial intelligence have a decisive influence on social, economic and political processes.",
+    "bookId": "infocracy",
+    "conceptIds": [
+      "digital-panopticism",
+      "psychopolitics"
+    ],
+    "scholarIds": [
+      "michel-foucault",
+      "hannah-arendt"
+    ],
+    "pageReference": "Omnibus p. 1019 (The Information Regime)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2022).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-nonthings-1",
+    "text": "The terrestrial order, the order of the earth, consists of things that take on a permanent form and provide a stable environment for dwelling. This terrestrial order is today being replaced by the digital order. The digital order de-reifies the world by informatizing it.",
+    "bookId": "non-things",
+    "conceptIds": [
+      "vita-contemplativa",
+      "crisis-of-narration"
+    ],
+    "scholarIds": [
+      "hannah-arendt",
+      "martin-heidegger"
+    ],
+    "pageReference": "Omnibus p. 1068 (From Things to Non-things)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2022).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-zen-1",
+    "text": "The present study is designed as a 'comparative' one. The philosophies of Plato, Leibniz, Fichte, Hegel, Schopenhauer, Nietzsche, Heidegger and others will be confronted with the insights of Zen Buddhism.",
+    "bookId": "philosophy-of-zen-buddhism",
+    "conceptIds": [
+      "vita-contemplativa"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "gwf-hegel",
+      "friedrich-nietzsche"
+    ],
+    "pageReference": "Omnibus p. 1144 (Preface)",
+    "editionNote": "Verbatim quotation from Polity Press English edition (trans. Daniel Steuer, 2022).",
+    "epistemicLayer": "direct-quotation",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "q-absence-1",
+    "text": "Far Eastern aesthetics privileges shadow, emptiness, and unforced happening over Western metaphysics of full presence and conceptual mastery.",
+    "bookId": "absence-culture-of-the-far-east",
+    "conceptIds": [
+      "vita-contemplativa",
+      "transparency-society"
+    ],
+    "scholarIds": [
+      "martin-heidegger",
+      "walter-benjamin"
+    ],
+    "pageReference": "Omnibus pp. 1218–1299",
+    "editionNote": "Summary of Han's central thesis in Absence (Polity Press, 2023).",
+    "epistemicLayer": "authors-argument",
     "verificationStatus": "verified"
   }
 ]
