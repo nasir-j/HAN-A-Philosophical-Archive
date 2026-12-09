@@ -19,18 +19,24 @@
       {
         "bookId": "vita-contemplativa",
         "note": "Heidegger's phenomenology of boredom and contemplative releasement (Gelassenheit) informs Han's defense of inactivity.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "pageReference": "Omnibus pp. 1320, 1324, 1326",
+        "status": "verified"
       },
       {
         "bookId": "disappearance-of-rituals",
         "note": "Referenced in relation to dwelling, stillness, and the loss of symbolic world-disclosure.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "pageReference": "Omnibus pp. 874–875, 879",
+        "status": "verified"
+      },
+      {
+        "bookId": "expulsion-of-the-other",
+        "note": "Engaged on anxiety, thresholds, and the phenomenology of listening.",
+        "pageReference": "Omnibus pp. 431, 433–434",
+        "status": "verified"
       }
     ],
     "relationshipToHan": "Foundational phenomenological influence. Han draws extensively on Heidegger's analysis of boredom, temporality, and non-instrumental stillness, while adapting them to diagnose digital hyper-connectivity.",
-    "relationshipStatus": "awaiting-source",
+    "relationshipStatus": "verified",
     "conceptIds": ["vita-contemplativa", "disappearance-of-rituals", "expulsion-of-the-other"],
     "bookIds": ["vita-contemplativa", "disappearance-of-rituals", "expulsion-of-the-other", "transparency-society"]
   },
@@ -53,19 +59,19 @@
     "verifiedReferences": [
       {
         "bookId": "burnout-society",
-        "note": "Han opens The Burnout Society by contrasting Foucault's disciplinary society with contemporary achievement society.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "note": "Han opens 'Beyond Disciplinary Society' by contrasting Foucault's disciplinary world of prisons and hospitals with contemporary achievement society.",
+        "pageReference": "Omnibus p. 11",
+        "status": "verified"
       },
       {
         "bookId": "psychopolitics",
-        "note": "Han critiques Foucault's biopolitics as insufficient for digital neoliberalism, proposing psychopolitics instead.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "note": "Han devotes chapters to 'Biopolitics' and 'Foucault's Dilemma', arguing that digital neoliberalism shifts from biopolitics to psychopolitics.",
+        "pageReference": "Omnibus pp. 183–187",
+        "status": "verified"
       }
     ],
     "relationshipToHan": "Primary theoretical interlocutor on power. Han both builds on and departs from Foucault, arguing that neoliberalism moves beyond bodily discipline and biopolitics into seductive psychopolitics and digital panopticism.",
-    "relationshipStatus": "awaiting-source",
+    "relationshipStatus": "verified",
     "conceptIds": ["achievement-society", "psychopolitics", "digital-panopticism"],
     "bookIds": ["burnout-society", "psychopolitics", "transparency-society"]
   },
@@ -88,19 +94,19 @@
     "verifiedReferences": [
       {
         "bookId": "burnout-society",
-        "note": "Han engages Arendt's critique of the animal laborans while arguing that the late-modern subject is even more hyperactive.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "note": "Han engages Arendt's critique of the animal laborans in the chapter 'Vita Activa', arguing that the late-modern subject is even more hyperactive.",
+        "pageReference": "Omnibus pp. 15, 17–18",
+        "status": "verified"
       },
       {
         "bookId": "vita-contemplativa",
-        "note": "Han directly reverses Arendt's prioritization of vita activa to mount a defense of vita contemplativa.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "note": "Han directly challenges Arendt's prioritization of vita activa to mount a defense of vita contemplativa.",
+        "pageReference": "Omnibus pp. 1325–1326, 1330",
+        "status": "verified"
       }
     ],
     "relationshipToHan": "Critical dialogue partner on action and contemplation. Han admires Arendt's diagnosis of modern labor society but challenges her elevation of active political life over contemplative stillness.",
-    "relationshipStatus": "awaiting-source",
+    "relationshipStatus": "verified",
     "conceptIds": ["vita-contemplativa", "burnout-society", "achievement-society"],
     "bookIds": ["burnout-society", "vita-contemplativa", "disappearance-of-rituals"]
   },
@@ -124,18 +130,24 @@
       {
         "bookId": "burnout-society",
         "note": "Han cites Benjamin's characterization of 'deep boredom' as the dream-bird that hatches the egg of experience.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "pageReference": "Omnibus p. 13",
+        "status": "verified"
+      },
+      {
+        "bookId": "transparency-society",
+        "note": "Engages Benjamin's distinction between cult value and exhibition value in 'The Society of Exhibition'.",
+        "pageReference": "Omnibus pp. 50, 53, 56",
+        "status": "verified"
       },
       {
         "bookId": "crisis-of-narration",
         "note": "Benjamin's distinction between narration and information anchors Han's diagnosis of storytelling's decline.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "pageReference": "Omnibus pp. 1379–1381",
+        "status": "verified"
       }
     ],
     "relationshipToHan": "Key aesthetic and cultural touchstone. Han frequently invokes Benjamin's concepts of aura, cult value, deep boredom, and narration to critique digital immediacy.",
-    "relationshipStatus": "awaiting-source",
+    "relationshipStatus": "verified",
     "conceptIds": ["crisis-of-narration", "transparency-society", "disappearance-of-rituals"],
     "bookIds": ["burnout-society", "transparency-society", "disappearance-of-rituals", "crisis-of-narration"]
   },
@@ -159,18 +171,18 @@
       {
         "bookId": "burnout-society",
         "note": "Han references Nietzsche's call for a 'vita contemplativa' and critique of modern hyper-restlessness.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "pageReference": "Omnibus pp. 12, 14, 16",
+        "status": "verified"
       },
       {
-        "bookId": "psychopolitics",
-        "note": "Nietzschean psychology and the figure of the 'idiot' as resistance to herd conformity appear in Han's discussion.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "bookId": "vita-contemplativa",
+        "note": "Opens 'Views of Inactivity' with Nietzsche's remark on active people who roll like stones.",
+        "pageReference": "Omnibus pp. 1306, 1312, 1315–1316",
+        "status": "verified"
       }
     ],
     "relationshipToHan": "Recurring philosophical voice. Han draws on Nietzsche's aphoristic style and his warning against a culture of ceaseless activity that lacks contemplative depth.",
-    "relationshipStatus": "awaiting-source",
+    "relationshipStatus": "verified",
     "conceptIds": ["vita-contemplativa", "psychopolitics", "burnout-society"],
     "bookIds": ["burnout-society", "psychopolitics", "vita-contemplativa", "agony-of-eros"]
   },
@@ -192,21 +204,21 @@
     ],
     "verifiedReferences": [
       {
-        "bookId": "burnout-society",
-        "note": "Han contrasts the Hegelian dialectic of negativity with the flat positivity of the achievement society.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
-      },
-      {
         "bookId": "agony-of-eros",
         "note": "Hegel's master-slave dialectic informs Han's analysis of desire, risk, and encounter with the Other.",
-        "pageReference": "Unavailable — awaiting uploaded edition",
-        "status": "awaiting-source"
+        "pageReference": "Omnibus pp. 82, 92, 95",
+        "status": "verified"
+      },
+      {
+        "bookId": "disappearance-of-rituals",
+        "note": "Cites Hegel's characterization of recognition as the process by which humans make themselves at home in the world.",
+        "pageReference": "Omnibus p. 833",
+        "status": "verified"
       }
     ],
     "relationshipToHan": "Dialectical touchstone. Han uses Hegelian negativity to show how modern positivity eliminates the friction necessary for growth, thought, and Eros.",
-    "relationshipStatus": "awaiting-source",
+    "relationshipStatus": "verified",
     "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
-    "bookIds": ["agony-of-eros", "psychopolitics", "burnout-society"]
+    "bookIds": ["agony-of-eros", "psychopolitics", "burnout-society", "disappearance-of-rituals"]
   }
 ]

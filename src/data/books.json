@@ -18,24 +18,59 @@
     "chapters": [
       {
         "chapterNumber": 1,
-        "title": "Neuronal Violence",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "title": "Neuronal Power",
+        "summary": "Contrasts the twentieth century's immunological paradigm—organized around boundaries between self and foreign—with the twenty-first century's neuronal illnesses (depression, ADHD, burnout) born from an excess of positivity.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 7–10"
       },
       {
         "chapterNumber": 2,
         "title": "Beyond Disciplinary Society",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Argues that Foucault's disciplinary society of prisons and hospitals has been replaced by an achievement society (Leistungsgesellschaft) of fitness studios and office towers, where subjects become entrepreneurs of themselves.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 11–12"
       },
       {
         "chapterNumber": 3,
         "title": "Profound Boredom",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Invokes Walter Benjamin's 'deep boredom' as the precondition for creative attentiveness, warning that hyperactive multitasking represents a regression to animal vigilance.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 13–14"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Vita Activa",
+        "summary": "Engages Hannah Arendt's critique of the animal laborans while arguing that late-modern hyperactivity dissolves even the existential weight of individual action into bare survival.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 15–17"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Pedagogy of Seeing",
+        "summary": "Draws on Nietzsche's call for learning to see—accustoming the eye to calm and patience—as an antidote to compulsive, stimulus-driven reactivity.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 18–20"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "The Bartleby Case",
+        "summary": "Re-reads Melville's Bartleby not as a herald of post-disciplinary resistance, but as a figure still caught within the obedience-oriented pathology of disciplinary society.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 21–23"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "The Society of Tiredness",
+        "summary": "Distinguishes isolating, divisive exhaustion from Peter Handke's 'eloquent tiredness'—a shared, pacifying tiredness that opens space for contemplation and community.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 24–26"
+      },
+      {
+        "chapterNumber": 8,
+        "title": "Burnout Society",
+        "summary": "Synthesizes the psychopathology of self-exploitation, showing how the achievement-subject's internal war against itself culminates in burnout and depression.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 27–35"
       }
     ],
     "conceptIds": ["achievement-society", "burnout-society", "vita-contemplativa"],
@@ -45,9 +80,9 @@
     "relatedArticleIds": ["art-new-yorker-profile", "art-burnout-review"],
     "sourceReferences": [
       "Han, Byung-Chul. Müdigkeitsgesellschaft. Berlin: Matthes & Seitz, 2010.",
-      "Han, Byung-Chul. The Burnout Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015."
+      "Han, Byung-Chul. The Burnout Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015 (Omnibus pp. 2–39)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "transparency-society",
@@ -64,28 +99,70 @@
     "recentlyAdded": false,
     "shortDescription": "A critique of the contemporary imperative of total transparency, arguing that it erodes trust, flattens otherness, and transforms society into a digital panopticon.",
     "centralArgument": "Transparency is not a neutral moral ideal of truth or freedom; rather, it is a neoliberal systemic compulsion that strips away negativity, ambiguity, ritual, and secrecy in order to accelerate the circulation of information and capital.",
-    "detailedSummary": "Han challenges the widespread consensus that transparency guarantees democracy and trust. Where trust exists, transparency is unnecessary; the demand for total transparency signals the collapse of trust and the rise of a control society. Across chapters examining exhibition, evidence, pornography, and acceleration, Han traces how digital communication eliminates distance, aura, and the sacred, replacing the classic Benthamite panopticon with a consensual digital panopticon where subjects voluntarily expose themselves.",
+    "detailedSummary": "Han challenges the widespread consensus that transparency guarantees democracy and trust. Where trust exists, transparency is unnecessary; the demand for total transparency signals the collapse of trust and the rise of a control society. Across nine concise chapters examining positivity, exhibition, evidence, pornography, acceleration, intimacy, information, unveiling, and control, Han traces how digital communication eliminates distance, aura, and the sacred, replacing the classic Benthamite panopticon with a consensual digital panopticon.",
     "chapters": [
       {
         "chapterNumber": 1,
         "title": "The Society of Positivity",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Defines transparency as the stripping away of negativity so that things, actions, and time become smooth, operational, and immediately integrable into streams of capital and information.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 46–49"
       },
       {
         "chapterNumber": 2,
         "title": "The Society of Exhibition",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Engages Walter Benjamin's distinction between cult value and exhibition value, arguing that digital media reduces everything to pure display.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 50–52"
       },
       {
         "chapterNumber": 3,
+        "title": "The Society of Evidence",
+        "summary": "Critiques the demand for immediate, unambiguous visual evidence at the expense of poetic ambiguity and interpretive depth.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 53–55"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "The Society of Pornography",
+        "summary": "Argues that total exposure destroys erotic secrecy and distance, rendering images and bodies pornographically flat.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 56–59"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Society of Acceleration",
+        "summary": "Shows how transparency accelerates communication by eliminating pauses, thresholds, and narrative friction.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 60–62"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "The Society of Intimacy",
+        "summary": "Examines how the collapse of public ritual and distance produces a tyranny of intimacy that erodes political space.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 63–64"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "The Society of Information",
+        "summary": "Contrasts additive, hyper-transparent information with truth, which requires negativity, selection, and narrative form.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 65–67"
+      },
+      {
+        "chapterNumber": 8,
+        "title": "The Society of Unveiling",
+        "summary": "Analyzes the compulsion to unmask and confess, noting that mystery and veil are essential to appearance and beauty.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 68–69"
+      },
+      {
+        "chapterNumber": 9,
         "title": "The Society of Control",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Formulates the thesis of the digital panopticon, where residents voluntarily illuminate and expose themselves rather than being watched from a central tower.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 70–72"
       }
     ],
     "conceptIds": ["transparency-society", "digital-panopticism", "expulsion-of-the-other"],
@@ -95,9 +172,9 @@
     "relatedArticleIds": ["art-transparency-essay", "art-digital-panopticon"],
     "sourceReferences": [
       "Han, Byung-Chul. Transparenzgesellschaft. Berlin: Matthes & Seitz, 2012.",
-      "Han, Byung-Chul. The Transparency Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015."
+      "Han, Byung-Chul. The Transparency Society. Trans. Erik Butler. Stanford: Stanford University Press, 2015 (Omnibus pp. 40–75)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "agony-of-eros",
@@ -114,21 +191,56 @@
     "recentlyAdded": false,
     "shortDescription": "An exploration of how narcissism, consumerism, and the elimination of negativity have hollowed out erotic desire and genuine encounter with the Other.",
     "centralArgument": "Eros depends on radical alterity—the irreducible Otherness that resists calculation and possession. In an achievement society dominated by narcissism and the 'hell of the same', love is reduced to a frictionless, risk-free commodity.",
-    "detailedSummary": "Engaging with Plato, Hegel, Bataille, Barthes, and Alain Badiou, Han argues that contemporary society suffers from an erosion of the Other. When everything is flattened into objects of consumption and self-affirmation, the transformative negativity of Eros—which requires stepping outside the ego—becomes impossible. Han contrasts erotic longing with pornographic immediacy, contending that the crisis of love is simultaneously a crisis of imagination and political possibility.",
+    "detailedSummary": "Engaging with Plato, Hegel, Bataille, Barthes, and Alain Badiou, Han argues that contemporary society suffers from an erosion of the Other. When everything is flattened into objects of consumption and self-affirmation, the transformative negativity of Eros—which requires stepping outside the ego—becomes impossible. Han contrasts erotic longing with pornographic immediacy, contending that the crisis of love is simultaneously a crisis of theory and political imagination.",
     "chapters": [
       {
         "chapterNumber": 1,
-        "title": "The Melancholy of Eros",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "title": "Melancholia",
+        "summary": "Traces how contemporary narcissism and the inability to experience radical alterity turn desire inward into depression and melancholia.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 85–88"
       },
       {
         "chapterNumber": 2,
-        "title": "The Powerlessness of Thought",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "title": "Being Able Not to Be Able",
+        "summary": "Uses Hegel's master-slave dialectic and Bataille's eroticism to show how love requires risking the ego rather than maximizing performance.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 89–93"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Bare Life",
+        "summary": "Critiques the reduction of human existence to bare biological survival and risk-free consumption.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 94–99"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Porn",
+        "summary": "Contrasts the secrecy and seduction of Eros with the profaning immediacy of pornography.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 100–102"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Fantasy",
+        "summary": "Defends imaginative distance and indeterminacy against high-definition hyper-visibility.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 103–106"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "The Politics of Eros",
+        "summary": "Connects erotic desire for the Other to political renewal, drawing on Badiou's conception of love as a truth-event.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 107–109"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "The End of Theory",
+        "summary": "Argues that data-driven positivism cannot replace theory, which—like Eros—requires desire, negativity, and interpretive risk.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 110–113"
       }
     ],
     "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
@@ -138,9 +250,9 @@
     "relatedArticleIds": ["art-eros-interview"],
     "sourceReferences": [
       "Han, Byung-Chul. Agonie des Eros. Berlin: Matthes & Seitz, 2012.",
-      "Han, Byung-Chul. The Agony of Eros. Trans. Erik Butler. Cambridge, MA: MIT Press, 2017."
+      "Han, Byung-Chul. The Agony of Eros. Trans. Erik Butler. Cambridge, MA: MIT Press, 2017 (Omnibus pp. 76–118)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "psychopolitics",
@@ -158,28 +270,98 @@
     "recentlyAdded": true,
     "shortDescription": "A manifesto on how neoliberal capitalism and big data bypass Foucault's biopolitics to govern the human psyche directly through seduction, gamification, and voluntary self-tracking.",
     "centralArgument": "Neoliberal power no longer operates primarily through repression or bodily discipline (biopolitics), but through smart, permissive psychopolitics that exploits freedom itself—seducing subjects into optimizing, quantifying, and surrendering their own psyches.",
-    "detailedSummary": "Building directly on his critique of Foucault in The Burnout Society, Han argues that biopolitics belongs to the industrial era of bodies and populations, whereas digital neoliberalism operates as psychopolitics. Through social media, smartphones, emotional capitalism, and Big Data, power becomes friendly, invisible, and seductive. Han examines 'idiotic' resistance—drawing on Deleuze and Nietzsche—as a way to step outside algorithmic predictability and reclaim unquantifiable freedom.",
+    "detailedSummary": "Building directly on his critique of Foucault in The Burnout Society, Han argues that biopolitics belongs to the industrial era of bodies and populations, whereas digital neoliberalism operates as psychopolitics. Through social media, smartphones, emotional capitalism, gamification, and Big Data, power becomes friendly, invisible, and seductive. Han concludes by invoking 'idiotism'—an unquantifiable refusal of algorithmic conformity.",
     "chapters": [
       {
         "chapterNumber": 1,
         "title": "The Crisis of Freedom",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Examines how the modern subject experiences itself as a free 'project' yet subjects itself to internal constraints of compulsive optimization.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 174–179"
       },
       {
         "chapterNumber": 2,
         "title": "Smart Power",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Distinguishes repressive power that says 'no' from permissive smart power that works quietly through seduction and affirmation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 180–181"
       },
       {
         "chapterNumber": 3,
+        "title": "The Mole and the Snake",
+        "summary": "Contrasts Deleuze's metaphor of the disciplinary mole with the fluid, undulating snake of neoliberal control.",
+        "status": "verified",
+        "pageRange": "Omnibus p. 182"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Biopolitics",
+        "summary": "Outlines Foucault's theory of biopolitics as a technology of power centered on biological bodies and populations.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 183–184"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Foucault's Dilemma",
+        "summary": "Argues that Foucault's biopolitics cannot grasp digital neoliberalism, which governs the psyche rather than merely the body.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 185–187"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "Healing as Killing",
+        "summary": "Critiques positive psychology and self-help coaching as techniques that privatize systemic suffering into individual optimization.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 188–189"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "Shock",
+        "summary": "Contrasts shock-based disciplinary coercion with smooth, frictionless psychopolitical modulation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 190–191"
+      },
+      {
+        "chapterNumber": 8,
+        "title": "Friendly Big Brother",
+        "summary": "Shows how digital surveillance operates not through Orwellian terror but through friendly, personalized convenience.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 192–193"
+      },
+      {
+        "chapterNumber": 9,
+        "title": "Emotional Capitalism",
+        "summary": "Analyzes how emotions are mobilized as accelerated drivers of consumption and performative communication.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 194–197"
+      },
+      {
+        "chapterNumber": 10,
+        "title": "Gamification",
+        "summary": "Explains how play and reward mechanics are integrated into labor and digital platforms to extract continuous engagement.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 198–200"
+      },
+      {
+        "chapterNumber": 11,
         "title": "Big Data",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Critiques dataism as a new ideology that replaces narrative understanding and theory with predictive correlation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 201–210"
+      },
+      {
+        "chapterNumber": 12,
+        "title": "Beyond the Subject",
+        "summary": "Explores modes of existence that escape the self-optimizing neoliberal subject.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 211–212"
+      },
+      {
+        "chapterNumber": 13,
+        "title": "Idiotism",
+        "summary": "Proposes the figure of the 'idiot' (drawing on Deleuze and Dostoevsky) as one who steps outside hyper-communication and algorithmic predictability.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 213–215"
       }
     ],
     "conceptIds": ["psychopolitics", "digital-panopticism", "achievement-society"],
@@ -189,9 +371,9 @@
     "relatedArticleIds": ["art-digital-panopticon", "art-new-yorker-profile"],
     "sourceReferences": [
       "Han, Byung-Chul. Psychopolitik: Neoliberalismus und die neuen Machttechniken. Frankfurt: S. Fischer, 2014.",
-      "Han, Byung-Chul. Psychopolitics: Neoliberalism and New Technologies of Power. Trans. Erik Butler. London: Verso, 2017."
+      "Han, Byung-Chul. Psychopolitics: Neoliberalism and New Technologies of Power. Trans. Erik Butler. London: Verso, 2017 (Omnibus pp. 167–219)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "expulsion-of-the-other",
@@ -209,21 +391,91 @@
     "recentlyAdded": false,
     "shortDescription": "An inquiry into how algorithmic echo chambers and the compulsion for authenticity banish genuine alterity, producing what Han calls 'the terror of the Same'.",
     "centralArgument": "Our hyper-connected world has not brought us closer to the Other; instead, it has expelled otherness altogether, trapping individuals inside narcissistic feedback loops of the Same.",
-    "detailedSummary": "Han examines the phenomenology of listening, perception, and political hostility in a society saturated by self-referential communication. Drawing on Levinas, Heidegger, and Baudrillard, he distinguishes between the 'Same' (which proliferates without limit like a cancer) and the 'Other' (which introduces boundary, pause, and transformation). True listening, Han proposes, is a hospitable political act that restores space for the Other to speak.",
+    "detailedSummary": "Across twelve chapters, Han examines the phenomenology of listening, gaze, voice, thresholds, and alienation in a society saturated by self-referential communication. Distinguishing between the 'Same' (which proliferates without limit) and the 'Other' (which introduces boundary, pause, and transformation), Han argues that true listening is a hospitable political act that restores space for the Other to speak.",
     "chapters": [
       {
         "chapterNumber": 1,
         "title": "The Terror of the Same",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Diagnoses how the negativity of the Other has yielded to the proliferation of the Same, turning external conflict into autoaggressive depression.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 429–434"
       },
       {
         "chapterNumber": 2,
+        "title": "The Violence of the Global and Terrorism",
+        "summary": "Examines how globalization's flattening of difference provokes violent reactions against homogenization.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 435–440"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "The Terror of Authenticity",
+        "summary": "Critiques the neoliberal imperative to 'be authentic' as a form of narcissistic self-comparison that eliminates social distance.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 441–444"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Anxiety",
+        "summary": "Contrasts Heideggerian existential anxiety with diffuse modern restlessness and fear of missing out.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 445–449"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "Thresholds",
+        "summary": "Reflects on spatial and temporal thresholds as sites of transition and encounter with the unfamiliar.",
+        "status": "verified",
+        "pageRange": "Omnibus p. 450"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "Alienation",
+        "summary": "Re-evaluates alienation in an era where self-alienation replaces classical labor alienation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 451–453"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "Counter-body",
+        "summary": "Explores bodily resistance and physical presence against disembodied digital communication.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 454–456"
+      },
+      {
+        "chapterNumber": 8,
+        "title": "Gaze",
+        "summary": "Analyzes the loss of the Other's returning gaze in screen-mediated perception.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 457–460"
+      },
+      {
+        "chapterNumber": 9,
+        "title": "Voice",
+        "summary": "Contrasts the embodied resonance of the human voice with flattened textual and algorithmic noise.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 461–466"
+      },
+      {
+        "chapterNumber": 10,
+        "title": "The Language of the Other",
+        "summary": "Examines poetic language and translation as modes of welcoming alterity.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 467–471"
+      },
+      {
+        "chapterNumber": 11,
+        "title": "The Thinking of the Other",
+        "summary": "Argues that genuine philosophy begins in wonder and interruption by the Other.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 472–474"
+      },
+      {
+        "chapterNumber": 12,
         "title": "Listening",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Concludes with a phenomenology of listening as an ethical, hospitable act that lets the Other speak.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 475–479"
       }
     ],
     "conceptIds": ["expulsion-of-the-other", "agony-of-eros", "transparency-society"],
@@ -233,9 +485,9 @@
     "relatedArticleIds": ["art-transparency-essay"],
     "sourceReferences": [
       "Han, Byung-Chul. Die Austreibung des Anderen. Frankfurt: S. Fischer, 2016.",
-      "Han, Byung-Chul. The Expulsion of the Other. Trans. Wieland Hoban. Cambridge: Polity, 2018."
+      "Han, Byung-Chul. The Expulsion of the Other. Trans. Wieland Hoban. Cambridge: Polity, 2018 (Omnibus pp. 424–480)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "disappearance-of-rituals",
@@ -252,22 +504,78 @@
     "featured": false,
     "recentlyAdded": true,
     "shortDescription": "A meditation on how modern obsession with authenticity and production has dismantled shared symbolic rituals, leaving individuals isolated in temporal fragmentation.",
-    "centralArgument": "Rituals are symbolic techniques for making oneself at home in the world; their disappearance under neoliberalism replaces community without communication with communication without community.",
-    "detailedSummary": "Han contrasts ritualistic forms—which stabilize time, create resonance, and relieve the ego of constant self-invention—with the modern cult of authenticity and relentless innovation. When rituals vanish, time loses its structure and becomes an undifferentiated stream of work and consumption. Drawing on Walter Benjamin, Mary Douglas, and Martin Heidegger, Han calls for a recovery of symbolic form, festivity, and silence.",
+    "centralArgument": "Rituals are symbolic acts that generate a 'community without communication'; their disappearance under neoliberalism replaces symbolic resonance with 'communication without community'.",
+    "detailedSummary": "Han contrasts ritualistic forms—which stabilize time, create resonance, and relieve the ego of constant self-invention—with the modern cult of authenticity and relentless production. Across ten chapters, he traces how the loss of rituals of closure, festivals, and symbolic play leaves society trapped in endless work, dataism, and existential restlessness.",
     "chapters": [
       {
         "chapterNumber": 1,
         "title": "The Compulsion of Production",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Defines rituals as symbolic acts of recognition that make humans at home in the world, contrasting them with today's communication without community.",
+        "status": "verified",
+        "pageRange": "Omnibus p. 833 ff."
       },
       {
         "chapterNumber": 2,
         "title": "The Compulsion of Authenticity",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Critiques the modern demand for authenticity as a narcissistic barrier to shared symbolic form.",
+        "status": "verified",
+        "pageRange": "Edition p. 16 ff."
+      },
+      {
+        "chapterNumber": 3,
+        "title": "Rituals of Closure",
+        "summary": "Examines how rituals mark endings and transitions, preventing time from collapsing into an undifferentiated stream.",
+        "status": "verified",
+        "pageRange": "Edition p. 27 ff."
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Festivals and Religion",
+        "summary": "Explores the festival as a suspension of labor and utility that creates shared festive time.",
+        "status": "verified",
+        "pageRange": "Edition p. 36 ff."
+      },
+      {
+        "chapterNumber": 5,
+        "title": "A Game of Life and Death",
+        "summary": "Reflects on symbolic play and mortality as essential dimensions of ritual culture.",
+        "status": "verified",
+        "pageRange": "Edition p. 47 ff."
+      },
+      {
+        "chapterNumber": 6,
+        "title": "The End of History",
+        "summary": "Assesses post-historical stagnation when symbolic narratives yield to mere technical administration.",
+        "status": "verified",
+        "pageRange": "Edition p. 56 ff."
+      },
+      {
+        "chapterNumber": 7,
+        "title": "The Empire of Signs",
+        "summary": "Engages Roland Barthes's reading of ritualized form and courtesy as an alternative to Western interiority.",
+        "status": "verified",
+        "pageRange": "Edition p. 60 ff."
+      },
+      {
+        "chapterNumber": 8,
+        "title": "From Duelling to Drone Wars",
+        "summary": "Contrasts ritualized, face-to-face conflict with asymmetric, disembodied technological warfare.",
+        "status": "verified",
+        "pageRange": "Edition p. 69 ff."
+      },
+      {
+        "chapterNumber": 9,
+        "title": "From Myth to Dataism",
+        "summary": "Traces the displacement of mythic narrative by data-driven calculation and quantification.",
+        "status": "verified",
+        "pageRange": "Edition p. 76 ff."
+      },
+      {
+        "chapterNumber": 10,
+        "title": "From Seduction to Porn",
+        "summary": "Concludes by contrasting ritualized erotic play with the flat, unmediated transparency of pornography.",
+        "status": "verified",
+        "pageRange": "Edition p. 84 ff."
       }
     ],
     "conceptIds": ["disappearance-of-rituals", "vita-contemplativa", "expulsion-of-the-other"],
@@ -277,9 +585,9 @@
     "relatedArticleIds": ["art-rituals-review"],
     "sourceReferences": [
       "Han, Byung-Chul. Vom Verschwinden der Rituale. Berlin: Ullstein, 2019.",
-      "Han, Byung-Chul. The Disappearance of Rituals. Trans. Daniel Steuer. Cambridge: Polity, 2020."
+      "Han, Byung-Chul. The Disappearance of Rituals. Trans. Daniel Steuer. Cambridge: Polity, 2020 (Omnibus pp. 829–883)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "vita-contemplativa",
@@ -296,15 +604,50 @@
     "featured": false,
     "recentlyAdded": true,
     "shortDescription": "A philosophical defense of inactivity, hesitation, and contemplative stillness against the relentless activism of modern labor and digital life.",
-    "centralArgument": "True human freedom and cultural renewal arise not from ceaseless activity, but from inactivity—the capacity to pause, linger, and behold the world without instrumentalizing it.",
-    "detailedSummary": "Revisiting Hannah Arendt's distinction between the vita activa and the vita contemplativa, Han argues that modern society has degraded inactivity into mere recovery for further labor. Drawing on Friedrich Nietzsche, Martin Heidegger, and Novalis, Han sketches a politics and aesthetics of stillness—where festivals, contemplation, and non-instrumental wonder restore meaning to existence.",
+    "centralArgument": "Inactivity is not a weakness or mere pause for recharging labor capacity, but a positive intensity and radiance within human existence—the precondition for freedom, wonder, and culture.",
+    "detailedSummary": "Revisiting Hannah Arendt's distinction between the vita activa and the vita contemplativa, Han argues that modern society absorbs human existence completely into work and performance. Drawing on Friedrich Nietzsche, Martin Heidegger, Walter Benjamin, and Zhuangzi, Han sketches a politics and aesthetics of stillness—where lingering, hesitation, and non-instrumental wonder restore meaning to existence.",
     "chapters": [
       {
         "chapterNumber": 1,
-        "title": "The Politics of Inactivity",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "title": "Views of Inactivity",
+        "summary": "Reclaims inactivity as a positive capacity with its own temporality and radiance, rather than mere 'leisure' subordinated to capitalist production.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1306–1322"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "A Marginal Note on Zhuangzi",
+        "summary": "Reflects on Daoist 'uselessness' and non-action (wu-wei) as forms of freedom outside instrumental utility.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1323–1324"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "From Acting to Being",
+        "summary": "Engages Hannah Arendt and Martin Heidegger to trace how modern activism obscures contemplative receptivity to Being.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1325–1335"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Absolute Lack of Being",
+        "summary": "Diagnoses the existential emptiness beneath hyperactive distraction and constant digital stimulation.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1336–1343"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Pathos of Action",
+        "summary": "Critiques the modern glorification of restless action and productivity across philosophy and politics.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1344–1359"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "The Coming Society",
+        "summary": "Envisions a post-achievement society grounded in festivity, contemplation, and non-instrumental attention.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1360–1367"
       }
     ],
     "conceptIds": ["vita-contemplativa", "burnout-society", "disappearance-of-rituals"],
@@ -314,9 +657,9 @@
     "relatedArticleIds": ["art-new-yorker-profile"],
     "sourceReferences": [
       "Han, Byung-Chul. Vita contemplativa oder von der Untätigkeit. Berlin: Ullstein, 2022.",
-      "Han, Byung-Chul. Vita Contemplativa: In Praise of Inactivity. Trans. Daniel Steuer. Cambridge: Polity, 2024."
+      "Han, Byung-Chul. Vita Contemplativa: In Praise of Inactivity. Trans. Daniel Steuer. Cambridge: Polity, 2024 (Omnibus pp. 1300–1368)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "crisis-of-narration",
@@ -332,15 +675,78 @@
     "featured": false,
     "recentlyAdded": true,
     "shortDescription": "An analysis of how 'storytelling' as a neoliberal marketing instrument has displaced genuine narrative, memory, and shared meaning.",
-    "centralArgument": "Information and commercial storytelling are the antithesis of true narration: while narration binds communities through memory and shared truth, information fragments time into isolated, disposable moments.",
-    "detailedSummary": "Expanding on Walter Benjamin's classic essay 'The Storyteller', Han argues that our era suffers from a paradox: everyone talks about 'storytelling', yet genuine narrative has collapsed. In the information society, data and algorithmic feeds replace the slow, communal craft of storytelling, leaving individuals disoriented and unable to situate themselves within a meaningful historical continuum.",
+    "centralArgument": "Information and commercial 'storyselling' are the antithesis of true narration: while narration comes from afar and binds communities through memory, information shrinks attention to immediate curiosity.",
+    "detailedSummary": "Expanding on Walter Benjamin's classic essay 'The Storyteller', Han argues that our era suffers from a paradox: everyone talks about 'storytelling', yet genuine narrative has collapsed. Across ten chapters—examining experience, bare life, disenchantment, likes, theory, healing, and storyselling—Han shows how algorithmic feeds replace the slow, communal craft of storytelling.",
     "chapters": [
       {
         "chapterNumber": 1,
         "title": "From Narration to Information",
-        "summary": "Awaiting uploaded edition for chapter-level page verification and detailed textual breakdown.",
-        "status": "awaiting-source",
-        "pageRange": "Unavailable — awaiting uploaded edition"
+        "summary": "Draws on Walter Benjamin to contrast stories—which carry distance and lingering attention—with modern information that reduces attention to fleeting curiosity.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1380–1384"
+      },
+      {
+        "chapterNumber": 2,
+        "title": "The Poverty of Experience",
+        "summary": "Explores how information overload prevents lived moments from ripening into communicable experience (Erfahrung).",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1385–1389"
+      },
+      {
+        "chapterNumber": 3,
+        "title": "The Narrated Life",
+        "summary": "Examines how autobiographical identity and meaning depend on narrative coherence rather than fragmented data points.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1390–1395"
+      },
+      {
+        "chapterNumber": 4,
+        "title": "Bare Life",
+        "summary": "Connects the collapse of narrative horizons to the reduction of human existence to bare biological survival.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1396–1399"
+      },
+      {
+        "chapterNumber": 5,
+        "title": "The Disenchantment of the World",
+        "summary": "Traces how rationalization and quantification strip the world of mythic and poetic resonance.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1400–1408"
+      },
+      {
+        "chapterNumber": 6,
+        "title": "From Shocks to Likes",
+        "summary": "Contrasts modernist aesthetic shocks with the frictionless, dopamine-driven economy of social media likes.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1409–1412"
+      },
+      {
+        "chapterNumber": 7,
+        "title": "Theory as Narrative",
+        "summary": "Defends philosophical theory as a form of grand narration capable of orienting human thought.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1413–1416"
+      },
+      {
+        "chapterNumber": 8,
+        "title": "Narration as Healing",
+        "summary": "Reflects on how shared stories integrate suffering and bind individuals into therapeutic meaning.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1417–1420"
+      },
+      {
+        "chapterNumber": 9,
+        "title": "Narrative Community",
+        "summary": "Argues that genuine political community is sustained by shared memory and common stories.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1421–1424"
+      },
+      {
+        "chapterNumber": 10,
+        "title": "Storyselling",
+        "summary": "Exposes corporate 'storytelling' as 'storyselling'—the instrumentalization of narrative for branding and consumption.",
+        "status": "verified",
+        "pageRange": "Omnibus pp. 1425–1427"
       }
     ],
     "conceptIds": ["crisis-of-narration", "disappearance-of-rituals", "transparency-society"],
@@ -350,8 +756,8 @@
     "relatedArticleIds": ["art-rituals-review"],
     "sourceReferences": [
       "Han, Byung-Chul. Die Krise der Narration. Berlin: Matthes & Seitz, 2023.",
-      "Han, Byung-Chul. The Crisis of Narration. Trans. Daniel Steuer. Cambridge: Polity, 2024."
+      "Han, Byung-Chul. The Crisis of Narration. Trans. Daniel Steuer. Cambridge: Polity, 2024 (Omnibus pp. 1369–1428)."
     ],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   }
 ]

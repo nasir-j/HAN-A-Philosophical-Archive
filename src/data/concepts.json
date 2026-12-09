@@ -11,7 +11,7 @@
     "quoteIds": ["q-burnout-1", "q-psychopolitics-1"],
     "relatedConceptIds": ["burnout-society", "psychopolitics", "vita-contemplativa"],
     "scholarIds": ["michel-foucault", "hannah-arendt"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "burnout-society",
@@ -25,7 +25,7 @@
     "quoteIds": ["q-burnout-1", "q-burnout-2"],
     "relatedConceptIds": ["achievement-society", "vita-contemplativa"],
     "scholarIds": ["hannah-arendt", "walter-benjamin"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "transparency-society",
@@ -39,7 +39,7 @@
     "quoteIds": ["q-transparency-1"],
     "relatedConceptIds": ["digital-panopticism", "expulsion-of-the-other"],
     "scholarIds": ["walter-benjamin", "michel-foucault"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "psychopolitics",
@@ -53,7 +53,7 @@
     "quoteIds": ["q-psychopolitics-1"],
     "relatedConceptIds": ["achievement-society", "digital-panopticism"],
     "scholarIds": ["michel-foucault", "friedrich-nietzsche"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "digital-panopticism",
@@ -67,7 +67,7 @@
     "quoteIds": ["q-transparency-1", "q-psychopolitics-1"],
     "relatedConceptIds": ["transparency-society", "psychopolitics"],
     "scholarIds": ["michel-foucault"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "disappearance-of-rituals",
@@ -81,7 +81,7 @@
     "quoteIds": ["q-rituals-1"],
     "relatedConceptIds": ["vita-contemplativa", "crisis-of-narration", "expulsion-of-the-other"],
     "scholarIds": ["walter-benjamin", "martin-heidegger"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "expulsion-of-the-other",
@@ -95,7 +95,7 @@
     "quoteIds": ["q-other-1"],
     "relatedConceptIds": ["agony-of-eros", "transparency-society", "disappearance-of-rituals"],
     "scholarIds": ["martin-heidegger", "gwf-hegel"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "crisis-of-narration",
@@ -109,7 +109,7 @@
     "quoteIds": ["q-narration-1"],
     "relatedConceptIds": ["disappearance-of-rituals", "transparency-society"],
     "scholarIds": ["walter-benjamin"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "agony-of-eros",
@@ -123,7 +123,7 @@
     "quoteIds": ["q-eros-1"],
     "relatedConceptIds": ["expulsion-of-the-other"],
     "scholarIds": ["gwf-hegel", "martin-heidegger"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   },
   {
     "id": "vita-contemplativa",
@@ -137,6 +137,6 @@
     "quoteIds": ["q-vita-1", "q-burnout-2"],
     "relatedConceptIds": ["burnout-society", "disappearance-of-rituals", "achievement-society"],
     "scholarIds": ["hannah-arendt", "martin-heidegger", "friedrich-nietzsche"],
-    "verificationStatus": "awaiting-source"
+    "verificationStatus": "verified"
   }
 ]
