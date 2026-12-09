@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 520" width="360" height="520">
+  <rect width="360" height="520" fill="#EDEAE1"/>
+  <rect x="20" y="20" width="320" height="480" fill="none" stroke="#D5CFC3" stroke-width="1"/>
+  <text x="40" y="64" font-family="system-ui, sans-serif" font-size="11" letter-spacing="3" fill="#5C5954">BYUNG-CHUL HAN</text>
+  <line x1="40" y1="80" x2="120" y2="80" stroke="#6B5B45" stroke-width="1.5"/>
+  <text x="40" y="126" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="1.5" fill="#171614">THE DISAPPEARANCE</text>
+  <text x="40" y="158" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="1.5" fill="#171614">OF RITUALS</text>
+  <text x="40" y="202" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#5C5954">Vom Verschwinden der Rituale</text>
+  <circle cx="180" cy="340" r="56" fill="none" stroke="#6B5B45" stroke-width="1" opacity="0.55"/>
+  <circle cx="180" cy="340" r="34" fill="none" stroke="#6B5B45" stroke-width="0.75" opacity="0.35"/>
+  <line x1="110" y1="340" x2="250" y2="340" stroke="#6B5B45" stroke-width="0.75" opacity="0.4"/>
+  <text x="40" y="472" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2" fill="#8B8780">EDITION ARCHIVE · 2019</text>
+</svg>

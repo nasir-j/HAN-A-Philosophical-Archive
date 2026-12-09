@@ -1,0 +1,212 @@
+[
+  {
+    "id": "martin-heidegger",
+    "name": "Martin Heidegger",
+    "lifespan": "1889–1976",
+    "tradition": "Phenomenology & Fundamental Ontology",
+    "biography": "German philosopher whose inquiry into the meaning of Being (Sein), temporality, dwelling, and modern technology profoundly shaped twentieth-century continental philosophy. Han completed his doctoral dissertation on Heidegger's concept of mood (Stimmung) at the University of Freiburg.",
+    "majorContributions": [
+      "Fundamental ontology and the question of Being (Dasein)",
+      "Critique of modern technology as Enframing (Gestell)",
+      "Phenomenology of mood, boredom, and poetic dwelling"
+    ],
+    "relevantWorks": [
+      "Being and Time (Sein und Zeit, 1927)",
+      "The Question Concerning Technology (1954)",
+      "The Fundamental Concepts of Metaphysics (1929–30)"
+    ],
+    "verifiedReferences": [
+      {
+        "bookId": "vita-contemplativa",
+        "note": "Heidegger's phenomenology of boredom and contemplative releasement (Gelassenheit) informs Han's defense of inactivity.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      },
+      {
+        "bookId": "disappearance-of-rituals",
+        "note": "Referenced in relation to dwelling, stillness, and the loss of symbolic world-disclosure.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      }
+    ],
+    "relationshipToHan": "Foundational phenomenological influence. Han draws extensively on Heidegger's analysis of boredom, temporality, and non-instrumental stillness, while adapting them to diagnose digital hyper-connectivity.",
+    "relationshipStatus": "awaiting-source",
+    "conceptIds": ["vita-contemplativa", "disappearance-of-rituals", "expulsion-of-the-other"],
+    "bookIds": ["vita-contemplativa", "disappearance-of-rituals", "expulsion-of-the-other", "transparency-society"]
+  },
+  {
+    "id": "michel-foucault",
+    "name": "Michel Foucault",
+    "lifespan": "1926–1984",
+    "tradition": "Post-Structuralism & Genealogy of Power",
+    "biography": "French philosopher and historian of systems of thought who analyzed how institutions, discourses, and biopolitical regimes produce modern subjectivity.",
+    "majorContributions": [
+      "Theory of disciplinary society and panopticism",
+      "Concept of biopolitics and governmentality",
+      "Genealogy of knowledge, madness, and sexuality"
+    ],
+    "relevantWorks": [
+      "Discipline and Punish (1975)",
+      "The History of Sexuality, Vol. 1 (1976)",
+      "The Birth of Biopolitics (1978–79)"
+    ],
+    "verifiedReferences": [
+      {
+        "bookId": "burnout-society",
+        "note": "Han opens The Burnout Society by contrasting Foucault's disciplinary society with contemporary achievement society.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      },
+      {
+        "bookId": "psychopolitics",
+        "note": "Han critiques Foucault's biopolitics as insufficient for digital neoliberalism, proposing psychopolitics instead.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      }
+    ],
+    "relationshipToHan": "Primary theoretical interlocutor on power. Han both builds on and departs from Foucault, arguing that neoliberalism moves beyond bodily discipline and biopolitics into seductive psychopolitics and digital panopticism.",
+    "relationshipStatus": "awaiting-source",
+    "conceptIds": ["achievement-society", "psychopolitics", "digital-panopticism"],
+    "bookIds": ["burnout-society", "psychopolitics", "transparency-society"]
+  },
+  {
+    "id": "hannah-arendt",
+    "name": "Hannah Arendt",
+    "lifespan": "1906–1975",
+    "tradition": "Political Philosophy & Phenomenology",
+    "biography": "German-American political theorist known for her analyses of totalitarianism, the public realm, and the tripartite division of human activity into labor, work, and action.",
+    "majorContributions": [
+      "Distinction between labor, work, and political action (vita activa)",
+      "Critique of the rise of the 'animal laborans' in modernity",
+      "Analysis of totalitarianism and the public sphere"
+    ],
+    "relevantWorks": [
+      "The Human Condition (1958)",
+      "The Origins of Totalitarianism (1951)",
+      "The Life of the Mind (1978)"
+    ],
+    "verifiedReferences": [
+      {
+        "bookId": "burnout-society",
+        "note": "Han engages Arendt's critique of the animal laborans while arguing that the late-modern subject is even more hyperactive.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      },
+      {
+        "bookId": "vita-contemplativa",
+        "note": "Han directly reverses Arendt's prioritization of vita activa to mount a defense of vita contemplativa.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      }
+    ],
+    "relationshipToHan": "Critical dialogue partner on action and contemplation. Han admires Arendt's diagnosis of modern labor society but challenges her elevation of active political life over contemplative stillness.",
+    "relationshipStatus": "awaiting-source",
+    "conceptIds": ["vita-contemplativa", "burnout-society", "achievement-society"],
+    "bookIds": ["burnout-society", "vita-contemplativa", "disappearance-of-rituals"]
+  },
+  {
+    "id": "walter-benjamin",
+    "name": "Walter Benjamin",
+    "lifespan": "1892–1940",
+    "tradition": "Critical Theory & Cultural Criticism",
+    "biography": "German-Jewish philosopher, cultural critic, and essayist associated with the Frankfurt School, celebrated for his writings on aura, mechanical reproduction, storytelling, and urban modernity.",
+    "majorContributions": [
+      "Concept of 'aura' and its decay in mechanical reproduction",
+      "Critique of information versus traditional storytelling",
+      "Reflections on deep boredom and historical memory"
+    ],
+    "relevantWorks": [
+      "The Work of Art in the Age of Mechanical Reproduction (1935)",
+      "The Storyteller (1936)",
+      "The Arcades Project (1927–40)"
+    ],
+    "verifiedReferences": [
+      {
+        "bookId": "burnout-society",
+        "note": "Han cites Benjamin's characterization of 'deep boredom' as the dream-bird that hatches the egg of experience.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      },
+      {
+        "bookId": "crisis-of-narration",
+        "note": "Benjamin's distinction between narration and information anchors Han's diagnosis of storytelling's decline.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      }
+    ],
+    "relationshipToHan": "Key aesthetic and cultural touchstone. Han frequently invokes Benjamin's concepts of aura, cult value, deep boredom, and narration to critique digital immediacy.",
+    "relationshipStatus": "awaiting-source",
+    "conceptIds": ["crisis-of-narration", "transparency-society", "disappearance-of-rituals"],
+    "bookIds": ["burnout-society", "transparency-society", "disappearance-of-rituals", "crisis-of-narration"]
+  },
+  {
+    "id": "friedrich-nietzsche",
+    "name": "Friedrich Nietzsche",
+    "lifespan": "1844–1900",
+    "tradition": "Continental Philosophy & Cultural Critique",
+    "biography": "German philologist and philosopher whose radical critique of morality, metaphysics, and modern exhaustion profoundly shaped twentieth- and twenty-first-century thought.",
+    "majorContributions": [
+      "Genealogy of morality and critique of herd conformity",
+      "Diagnosis of nihilism and the 'last man'",
+      "Reflections on slowness, contemplation, and philosophical solitude"
+    ],
+    "relevantWorks": [
+      "Thus Spoke Zarathustra (1883–85)",
+      "On the Genealogy of Morality (1887)",
+      "Human, All Too Human (1878)"
+    ],
+    "verifiedReferences": [
+      {
+        "bookId": "burnout-society",
+        "note": "Han references Nietzsche's call for a 'vita contemplativa' and critique of modern hyper-restlessness.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      },
+      {
+        "bookId": "psychopolitics",
+        "note": "Nietzschean psychology and the figure of the 'idiot' as resistance to herd conformity appear in Han's discussion.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      }
+    ],
+    "relationshipToHan": "Recurring philosophical voice. Han draws on Nietzsche's aphoristic style and his warning against a culture of ceaseless activity that lacks contemplative depth.",
+    "relationshipStatus": "awaiting-source",
+    "conceptIds": ["vita-contemplativa", "psychopolitics", "burnout-society"],
+    "bookIds": ["burnout-society", "psychopolitics", "vita-contemplativa", "agony-of-eros"]
+  },
+  {
+    "id": "gwf-hegel",
+    "name": "G.W.F. Hegel",
+    "lifespan": "1770–1831",
+    "tradition": "German Idealism & Dialectics",
+    "biography": "German philosopher whose dialectical system traced the development of Spirit (Geist), recognition, negativity, and historical consciousness.",
+    "majorContributions": [
+      "Dialectics of negativity and Aufhebung (sublation)",
+      "Master-slave dialectic and mutual recognition",
+      "Philosophy of history, aesthetics, and right"
+    ],
+    "relevantWorks": [
+      "Phenomenology of Spirit (1807)",
+      "Science of Logic (1812–16)",
+      "Elements of the Philosophy of Right (1820)"
+    ],
+    "verifiedReferences": [
+      {
+        "bookId": "burnout-society",
+        "note": "Han contrasts the Hegelian dialectic of negativity with the flat positivity of the achievement society.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      },
+      {
+        "bookId": "agony-of-eros",
+        "note": "Hegel's master-slave dialectic informs Han's analysis of desire, risk, and encounter with the Other.",
+        "pageReference": "Unavailable — awaiting uploaded edition",
+        "status": "awaiting-source"
+      }
+    ],
+    "relationshipToHan": "Dialectical touchstone. Han uses Hegelian negativity to show how modern positivity eliminates the friction necessary for growth, thought, and Eros.",
+    "relationshipStatus": "awaiting-source",
+    "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
+    "bookIds": ["agony-of-eros", "psychopolitics", "burnout-society"]
+  }
+]

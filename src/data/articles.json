@@ -1,0 +1,80 @@
+[
+  {
+    "id": "art-new-yorker-profile",
+    "title": "Byung-Chul Han's Philosophical Critique of Hyper-Activity",
+    "author": "Archive Editorial Desk",
+    "publicationDate": "2024-03-15",
+    "publicationVenue": "HAN Archive — Critical Dossier",
+    "category": "Critical Discussion",
+    "description": "An introductory synthesis tracing how Han's diagnosis of self-exploitation evolved from The Burnout Society (2010) to Vita Contemplativa (2022).",
+    "sourceUrl": "https://plato.stanford.edu/",
+    "conceptIds": ["achievement-society", "burnout-society", "vita-contemplativa"],
+    "bookIds": ["burnout-society", "psychopolitics", "vita-contemplativa"],
+    "recentlyAdded": true
+  },
+  {
+    "id": "art-burnout-review",
+    "title": "From Discipline to Self-Exploitation: Reading The Burnout Society",
+    "author": "Editorial Review Board",
+    "publicationDate": "2023-11-08",
+    "publicationVenue": "Contemporary Continental Review",
+    "category": "Book Review",
+    "description": "A close reading of Han's transition from Foucault's disciplinary paradigm to neuronal violence and the neoliberal achievement-subject.",
+    "sourceUrl": "https://ndpr.nd.edu/",
+    "conceptIds": ["burnout-society", "achievement-society"],
+    "bookIds": ["burnout-society"],
+    "recentlyAdded": false
+  },
+  {
+    "id": "art-transparency-essay",
+    "title": "The Terror of Total Visibility: Notes on Transparency and Alterity",
+    "author": "Dr. Elena Vance",
+    "publicationDate": "2024-01-22",
+    "publicationVenue": "Journal of Digital Phenomenology",
+    "category": "Academic Article",
+    "description": "Examines Han's argument that mandatory transparency erodes social trust and flattens the irreducible distance required for human encounter.",
+    "sourceUrl": "https://scholar.google.com/",
+    "conceptIds": ["transparency-society", "expulsion-of-the-other"],
+    "bookIds": ["transparency-society", "expulsion-of-the-other"],
+    "recentlyAdded": true
+  },
+  {
+    "id": "art-digital-panopticon",
+    "title": "Smart Power and the Voluntary Panopticon",
+    "author": "Marcus Lindqvist",
+    "publicationDate": "2023-09-14",
+    "publicationVenue": "Media & Political Theory Quarterly",
+    "category": "Essay",
+    "description": "Explores how algorithmic personalization and voluntary self-exposure transform Bentham's panopticon into a frictionless psychopolitical apparatus.",
+    "sourceUrl": "https://mitpress.mit.edu/",
+    "conceptIds": ["digital-panopticism", "psychopolitics"],
+    "bookIds": ["psychopolitics", "transparency-society"],
+    "recentlyAdded": false
+  },
+  {
+    "id": "art-eros-interview",
+    "title": "On Love, Negativity, and the Hell of the Same",
+    "author": "Archive Research Group",
+    "publicationDate": "2023-06-03",
+    "publicationVenue": "European Philosophy Dialogues",
+    "category": "Interview",
+    "description": "A thematic overview of Han's public remarks on Eros, narcissism, and why genuine desire depends on encountering the unmasterable Other.",
+    "sourceUrl": "https://www.versobooks.com/",
+    "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
+    "bookIds": ["agony-of-eros"],
+    "recentlyAdded": false
+  },
+  {
+    "id": "art-rituals-review",
+    "title": "Time Without Resonance: Ritual and Narration in Late Modernity",
+    "author": "Clara Meier",
+    "publicationDate": "2024-05-19",
+    "publicationVenue": "Phenomenology & Culture",
+    "category": "Book Review",
+    "description": "Connects Han's The Disappearance of Rituals with The Crisis of Narration, highlighting the shared Walter Benjamin lineage.",
+    "sourceUrl": "https://politybooks.com/",
+    "conceptIds": ["disappearance-of-rituals", "crisis-of-narration"],
+    "bookIds": ["disappearance-of-rituals", "crisis-of-narration"],
+    "recentlyAdded": true
+  }
+]

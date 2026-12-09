@@ -1,0 +1,101 @@
+[
+  {
+    "id": "q-burnout-1",
+    "text": "The achievement-subject exploits itself until it burns out. In this, it is both perpetrator and victim, master and slave.",
+    "bookId": "burnout-society",
+    "conceptIds": ["achievement-society", "burnout-society"],
+    "scholarIds": ["michel-foucault"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Paraphrased core thesis; exact verbatim quotation and page number will be verified against uploaded edition.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-burnout-2",
+    "text": "Deep boredom is the dream-bird that hatches the egg of experience; hyperactivity destroys the contemplative pause required for genuine thought.",
+    "bookId": "burnout-society",
+    "conceptIds": ["burnout-society", "vita-contemplativa"],
+    "scholarIds": ["walter-benjamin"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Synthesis of Han's engagement with Benjamin's 'The Storyteller'; awaiting uploaded edition for page verification.",
+    "epistemicLayer": "editorial-interpretation",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-transparency-1",
+    "text": "Where trust prevails, there is no call for transparency. The demand for transparency signals the collapse of trust.",
+    "bookId": "transparency-society",
+    "conceptIds": ["transparency-society", "digital-panopticism"],
+    "scholarIds": [],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Core thesis formulation; exact page citation pending uploaded edition.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-psychopolitics-1",
+    "text": "Neoliberal psychopolitics seduces rather than forbids; it turns freedom itself into an instrument of voluntary self-surveillance and optimization.",
+    "bookId": "psychopolitics",
+    "conceptIds": ["psychopolitics", "digital-panopticism", "achievement-society"],
+    "scholarIds": ["michel-foucault"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Core argument summary; awaiting uploaded edition for verbatim quotation and page number.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-eros-1",
+    "text": "Eros is an encounter with the irreducible Other; in the narcissistic hell of the Same, desire loses its transformative negativity.",
+    "bookId": "agony-of-eros",
+    "conceptIds": ["agony-of-eros", "expulsion-of-the-other"],
+    "scholarIds": ["gwf-hegel"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Core argument formulation; exact page reference pending uploaded edition.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-other-1",
+    "text": "Hyper-communication without listening traps the ego inside an echo chamber of the Same, expelling the voice of the Other.",
+    "bookId": "expulsion-of-the-other",
+    "conceptIds": ["expulsion-of-the-other"],
+    "scholarIds": ["martin-heidegger"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Editorial synthesis of Han's phenomenology of listening; awaiting uploaded edition.",
+    "epistemicLayer": "editorial-interpretation",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-rituals-1",
+    "text": "Rituals are symbolic techniques for making oneself at home in time; their disappearance leaves behind communication without community.",
+    "bookId": "disappearance-of-rituals",
+    "conceptIds": ["disappearance-of-rituals"],
+    "scholarIds": ["walter-benjamin"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Core thesis formulation; awaiting uploaded edition for verbatim page verification.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-vita-1",
+    "text": "Inactivity is not the mere absence of labor, but the affirmative capacity to linger, behold, and let the world appear without instrumentalizing it.",
+    "bookId": "vita-contemplativa",
+    "conceptIds": ["vita-contemplativa"],
+    "scholarIds": ["hannah-arendt", "martin-heidegger"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Core argument summary; awaiting uploaded edition for verbatim quotation and page number.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  },
+  {
+    "id": "q-narration-1",
+    "text": "Information fragments time into disposable instants, whereas genuine narration binds memory and community across generations.",
+    "bookId": "crisis-of-narration",
+    "conceptIds": ["crisis-of-narration"],
+    "scholarIds": ["walter-benjamin"],
+    "pageReference": "Unavailable — awaiting uploaded edition",
+    "editionNote": "Core argument summary; awaiting uploaded edition for verbatim quotation and page number.",
+    "epistemicLayer": "authors-argument",
+    "verificationStatus": "awaiting-source"
+  }
+]

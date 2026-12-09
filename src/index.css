@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Newsreader", Georgia, serif;
+  --font-editorial: "Newsreader", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #FAF8F4;
+  --color-ivory-muted: #F2EFE9;
+  --color-obsidian: #121211;
+  --color-obsidian-surface: #1B1B19;
+  --color-ink: #171614;
+  --color-ink-muted: #5C5954;
+  --color-ink-subtle: #8B8780;
+  --color-rule: #E4DFD5;
+  --color-rule-dark: #2B2A27;
+  --color-accent: #7A5C3E;
+  --color-accent-dark: #C29B75;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark {
+    background-color: var(--color-obsidian);
+    color: #EAE7E1;
+  }
+
+  ::selection {
+    background-color: rgba(122, 92, 62, 0.18);
+    color: inherit;
+  }
+
+  .dark ::selection {
+    background-color: rgba(194, 155, 117, 0.25);
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-editorial-body {
+  font-family: var(--font-editorial);
+}
+
+/* Subtle editorial horizontal rule */
+.editorial-rule {
+  height: 1px;
+  background-color: var(--color-rule);
+}
+
+.dark .editorial-rule {
+  background-color: var(--color-rule-dark);
+}
